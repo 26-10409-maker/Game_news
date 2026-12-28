@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 
 HEADERS = {"User-Agent": "GG-News-Bot/1.0"}
 SOURCES = {
- "배틀그라운드": {"kind":"html","url":"https://www.pubg.com/en/news/","domain":"pubg.com","label":"PUBG 공식 뉴스"},
+ "배틀그라운드": {"kind":"html","url":"https://press.krafton.com/en-US","domain":"press.krafton.com","label":"KRAFTON 공식 보도자료(PUBG 관련) "},
  "발로란트": {"kind":"html","url":"https://playvalorant.com/ko-kr/news/","domain":"playvalorant.com","label":"VALORANT 공식 새 소식"},
  "마인크래프트": {"kind":"rss","url":"https://www.minecraft.net/en-us/feeds/community-content/rss","domain":"minecraft.net","label":"Minecraft 공식 RSS"},
  "로블록스": {"kind":"html","url":"https://about.roblox.com/ko/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
@@ -82,7 +82,8 @@ def collect(game,s):
  p=Links(); p.feed(fetch(s["url"]).decode("utf-8",errors="replace")); rows=[]
  for href,title in p.items:
   path=urlparse(urljoin(s["url"],href)).path.lower()
-  if game in ("배틀그라운드","발로란트","오버워치 2") and "/news/" not in path: continue
+  if game in ("발로란트","오버워치 2") and "/news/" not in path: continue
+  if game=="배틀그라운드" and not any(k in title.lower() for k in ("pubg","battlegrounds")): continue
   if game=="로블록스" and not any(x in path for x in ("/newsroom/","/news/")): continue
   if game=="리그 오브 레전드" and "/news/" not in path: continue
   rows.append((href,title,"",""))
