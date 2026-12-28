@@ -27,6 +27,15 @@ class NewsCollectorTests(unittest.TestCase):
         parser.feed('<a href="/en/news/12345"><img alt="PUBG Patch Notes thumbnail"></a>')
         self.assertEqual(parser.items, [("/en/news/12345", "PUBG Patch Notes thumbnail")])
 
+    def test_pubg_collector_returns_official_article(self):
+        html = b'<a href="/en/news/12345"><img alt="PUBG Patch Notes thumbnail"></a>'
+        translated = (("PUBG 패치 노트", True, "translated"), ("", False, "empty"))
+        with patch.object(news, "fetch", return_value=html), patch.object(news, "translate_pair", return_value=translated):
+            items = news.collect("배틀그라운드", news.SOURCES["배틀그라운드"], {})
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["url"], "https://pubg.com/en/news/12345")
+        self.assertEqual(items[0]["category"], "업데이트")
+
     def test_game_specific_steam_sources_exist(self):
         for game in ("에이펙스 레전드", "카운터 스트라이크 2", "테라리아", "도타 2", "엘든 링", "발더스 게이트 3"):
             self.assertEqual(news.SOURCES[game]["kind"], "steam")
