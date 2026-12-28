@@ -1,8 +1,49 @@
 {
-  "generated_at": "2026-12-28T02:04:48.452790+00:00",
+  "generated_at": "2026-12-28T02:05:18.855225+00:00",
   "refresh_minutes": 30,
   "games": {
-    "배틀그라운드": [],
+    "배틀그라운드": [
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG Studios",
+        "summary": "",
+        "url": "https://press.krafton.com/PUBG/Focus/press-releases",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG Esports",
+        "summary": "",
+        "url": "https://press.krafton.com/Esports",
+        "published": "",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG: BATTLEGROUNDS",
+        "summary": "",
+        "url": "https://press.krafton.com/PUBG",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG: Black Budget",
+        "summary": "",
+        "url": "https://press.krafton.com/PUBG-Black-Budget",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG: BLINDSPOT",
+        "summary": "",
+        "url": "https://press.krafton.com/PUBG-BLINDSPOT",
+        "published": "",
+        "category": "공지"
+      }
+    ],
     "발로란트": [
       {
         "game": "발로란트",
@@ -240,11 +281,10 @@
   },
   "sources": {
     "배틀그라운드": {
-      "name": "KRAFTON 공식 보도자료(PUBG 관련) ",
-      "url": "https://press.krafton.com/en-US",
-      "status": "error",
-      "message": "HTTP Error 404: Not Found",
-      "count": 0
+      "name": "KRAFTON PUBG 공식 보도자료",
+      "url": "https://press.krafton.com/PUBG/Focus/press-releases",
+      "status": "ok",
+      "count": 5
     },
     "발로란트": {
       "name": "VALORANT 공식 새 소식",
