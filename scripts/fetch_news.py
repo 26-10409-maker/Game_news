@@ -48,7 +48,6 @@ GAME_PAGES = {
 
 # Steam's official per-app news endpoint; IDs identify the exact game.
 STEAM_APPS = {
-    "배틀그라운드": 578080,
     "에이펙스 레전드": 1172470,
     "카운터 스트라이크 2": 730,
     "콜 오브 듀티": 1938090,
