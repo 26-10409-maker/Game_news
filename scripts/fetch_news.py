@@ -80,9 +80,9 @@ for game, appid in STEAM_APPS.items():
         "label": game + " 공식 Steam 게임 뉴스",
     }
 
-def fetch(url, timeout=30):
+def fetch(url, timeout=12, attempts=2):
     last_error = None
-    for attempt in range(3):
+    for attempt in range(attempts):
         try:
             request = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(request, timeout=timeout) as response:
@@ -140,7 +140,7 @@ def translate_to_korean(text, cache):
     params = urllib.parse.urlencode({
         "client": "gtx", "sl": "auto", "tl": "ko", "dt": "t", "q": text[:4500],
     })
-    payload = json.loads(fetch(TRANSLATE_ENDPOINT + "?" + params, timeout=20).decode("utf-8"))
+    payload = json.loads(fetch(TRANSLATE_ENDPOINT + "?" + params, timeout=8, attempts=1).decode("utf-8"))
     segments = payload[0] if isinstance(payload, list) and payload else []
     translated = "".join(
         part[0] for part in segments
@@ -161,6 +161,25 @@ def safe_translate(text, cache):
     except Exception:
         fallback = fallback_korean(text)
         return fallback, fallback != text, "fallback" if fallback != text else "original"
+
+def translate_pair(title, summary, cache):
+    """Translate title and summary in one request to reduce latency."""
+    if not summary:
+        return safe_translate(title, cache), ("", False, "empty")
+    if title in cache and summary in cache:
+        return (cache[title], cache[title] != title, "translated"), (cache[summary], cache[summary] != summary, "translated")
+    marker = "ZXQGGNEWSSEPZXQ"
+    combined = title + "\n" + marker + "\n" + summary
+    try:
+        translated, changed = translate_to_korean(combined, cache)
+        if marker not in translated:
+            raise ValueError("번역 결과에서 구분자를 찾을 수 없습니다.")
+        title_ko, summary_ko = translated.split(marker, 1)
+        title_ko, summary_ko = title_ko.strip(), summary_ko.strip()
+        cache[title], cache[summary] = title_ko, summary_ko
+        return (title_ko, title_ko != title, "translated"), (summary_ko, summary_ko != summary, "translated")
+    except Exception:
+        return safe_translate(title, cache), safe_translate(summary, cache)
 
 def clean_text(value):
     value = html.unescape(value or "")
@@ -292,8 +311,9 @@ def normalize(game, entries, base, domain, cache):
             continue
         seen.add(url)
         summary = clean_text(summary)
-        title_ko, title_changed, title_status = safe_translate(title, cache)
-        summary_ko, summary_changed, summary_status = safe_translate(summary, cache) if summary else ("", False, "empty")
+        title_result, summary_result = translate_pair(title, summary, cache)
+        title_ko, title_changed, title_status = title_result
+        summary_ko, summary_changed, summary_status = summary_result
         item = {
             "game": game,
             "title": title,
@@ -308,7 +328,7 @@ def normalize(game, entries, base, domain, cache):
         }
         item["interest_score"] = attention_score(item)
         output.append(item)
-        if len(output) >= 30:
+        if len(output) >= 15:
             break
     output.sort(key=lambda x: x.get("published", ""), reverse=True)
     return output
