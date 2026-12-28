@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GG NEWS | 장르별 게임 뉴스</title>
+<style>
+:root{--bg:#080d16;--panel:#111a29;--panel2:#172438;--line:#293950;--txt:#f3f7fc;--muted:#9babc0;--mint:#5de5d0;--violet:#a99aff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1b3150 0,transparent 38%),var(--bg);color:var(--txt);font-family:Arial,"Noto Sans KR",sans-serif}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:4;background:#080d16ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:23px;font-weight:950;letter-spacing:1px}.logo span{color:var(--mint)}.nav small{color:var(--muted)}
+.hero{padding:48px 0 30px}.eyebrow{font-size:11px;color:var(--mint);letter-spacing:2px;font-weight:bold}.hero h1{font-size:clamp(34px,5vw,54px);line-height:1.12;margin:12px 0}.hero h1 span{color:var(--mint)}.hero p{color:var(--muted);line-height:1.7;margin:0;max-width:650px}
+.section{padding:20px 0}.heading{margin-bottom:15px}.heading h2{font-size:21px;margin:0}.heading p{font-size:13px;color:var(--muted);margin:6px 0 0}
+.genre-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.genre{border:1px solid var(--line);background:var(--panel);border-radius:15px;padding:19px;text-align:left;color:var(--txt);cursor:pointer;transition:.18s}.genre:hover,.genre.active{border-color:var(--mint);background:#14283a;transform:translateY(-2px)}.genre .ico{font-size:26px}.genre strong{display:block;font-size:16px;margin:10px 0 5px}.genre small{color:var(--muted);font-size:12px}
+.panel{border:1px solid var(--line);background:#0e1725;border-radius:17px;padding:20px;margin-top:18px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.panel-head h3{margin:0;font-size:18px}.back{border:1px solid var(--line);background:var(--panel2);color:var(--txt);padding:8px 12px;border-radius:9px;cursor:pointer}
+.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.game{border:1px solid var(--line);background:var(--panel);color:var(--txt);padding:15px;border-radius:12px;text-align:left;cursor:pointer}.game:hover,.game.active{border-color:var(--violet);background:#22213d}.game strong{display:block;margin-bottom:5px}.game small{color:var(--muted)}
+.toolbar{display:flex;gap:9px;margin:15px 0;flex-wrap:wrap}.search{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);color:var(--txt);padding:11px 13px;border-radius:10px;outline:none}.search:focus{border-color:var(--mint)}select{background:var(--panel);border:1px solid var(--line);color:var(--txt);padding:10px;border-radius:10px}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.news{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:17px;display:flex;flex-direction:column;min-height:190px}.meta{font-size:11px;color:var(--mint);font-weight:bold}.news h4{font-size:16px;line-height:1.45;margin:9px 0}.news p{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 14px}.foot{margin-top:auto;display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.label{border:1px solid var(--line);border-radius:99px;padding:4px 8px}
+.empty{padding:28px;text-align:center;border:1px dashed var(--line);border-radius:12px;color:var(--muted);grid-column:1/-1}.hint{margin:15px 0;padding:13px 15px;border:1px solid #66532f;background:#292316;color:#e9d5a8;border-radius:11px;font-size:12px;line-height:1.6}
+footer{border-top:1px solid var(--line);margin-top:35px;padding:23px 0;color:var(--muted);font-size:12px}
+@media(max-width:720px){.genre-grid{grid-template-columns:repeat(2,1fr)}.game-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.wrap{padding:0 15px}.news-grid{grid-template-columns:1fr}.hero{padding-top:35px}.nav small{display:none}.panel{padding:14px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><div class="logo">GG <span>NEWS</span></div><small>GENRE → GAME → NEWS</small></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">YOUR GAME NEWS HUB</div><h1>장르를 고르고,<br><span>게임 소식을 확인하세요.</span></h1><p>먼저 게임 장르를 선택하고, 그 안에서 원하는 게임을 누르면 해당 게임의 업데이트·이벤트·대회 소식을 볼 수 있어요.</p></section>
+<section class="section">
+ <div class="heading"><h2>01. 게임 장르 선택</h2><p>관심 있는 장르를 먼저 선택해 주세요.</p></div>
+ <div class="genre-grid" id="genres">
+  <button class="genre" data-genre="배틀로얄"><span class="ico">🪖</span><strong>배틀로얄</strong><small>생존과 최후의 승리</small></button>
+  <button class="genre" data-genre="FPS·슈팅"><span class="ico">🎯</span><strong>FPS · 슈팅</strong><small>전략적인 팀 전투와 사격</small></button>
+  <button class="genre" data-genre="샌드박스"><span class="ico">🧱</span><strong>샌드박스</strong><small>자유로운 창작과 탐험</small></button>
+  <button class="genre" data-genre="MOBA"><span class="ico">⚔️</span><strong>MOBA</strong><small>팀 기반 전략 전투</small></button>
+  <button class="genre" data-genre="액션·어드벤처"><span class="ico">🗡️</span><strong>액션 · 어드벤처</strong><small>모험과 액션 중심</small></button>
+  <button class="genre" data-genre="스포츠·레이싱"><span class="ico">🏎️</span><strong>스포츠 · 레이싱</strong><small>경쟁과 기록 도전</small></button>
+  <button class="genre" data-genre="RPG"><span class="ico">🧙</span><strong>RPG</strong><small>캐릭터 성장과 세계 탐험</small></button>
+  <button class="genre" data-genre="캐주얼·기타"><span class="ico">🎮</span><strong>캐주얼 · 기타</strong><small>다양한 인기 게임</small></button>
+ </div>
+ <div class="panel" id="gamePanel" hidden>
+  <div class="panel-head"><div><h3 id="gameHeading">02. 게임 선택</h3><div style="font-size:12px;color:var(--muted);margin-top:5px">선택한 장르에 속한 게임이에요.</div></div><button class="back" id="backGenre">← 장르 변경</button></div>
+  <div class="game-grid" id="games"></div>
+ </div>
+ <div class="panel" id="newsPanel" hidden>
+  <div class="panel-head"><div><h3 id="newsHeading">03. 게임 소식</h3><div style="font-size:12px;color:var(--muted);margin-top:5px">선택한 게임의 소식을 모아봤어요.</div></div><button class="back" id="backGames">← 게임 변경</button></div>
+  <div class="toolbar"><input class="search" id="search" placeholder="소식 검색: 업데이트, 이벤트, 대회 등"><select id="type"><option value="전체">전체 소식</option><option>업데이트</option><option>이벤트</option><option>e스포츠</option><option>신작·기타</option></select></div>
+  <div class="news-grid" id="news"></div>
+  <div class="hint">※ 현재 표시되는 뉴스는 화면 기능을 확인하기 위한 예시 콘텐츠입니다. 실제 최신 소식을 제공하려면 각 게임의 공식 뉴스 페이지 또는 신뢰할 수 있는 뉴스 API를 연결해야 합니다.</div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">GG NEWS · 장르별 인기 게임 소식 플랫폼</div></footer>
+<script>
+const catalog={
+"배틀로얄":["배틀그라운드","포트나이트","에이펙스 레전드"],
+"FPS·슈팅":["발로란트","오버워치 2","카운터 스트라이크 2","콜 오브 듀티"],
+"샌드박스":["마인크래프트","로블록스","테라리아"],
+"MOBA":["리그 오브 레전드","도타 2"],
+"액션·어드벤처":["GTA 5","젤다의 전설","엘든 링"],
+"스포츠·레이싱":["EA SPORTS FC","FC 온라인","포르자 호라이즌"],
+"RPG":["원신","붕괴: 스타레일","발더스 게이트 3"],
+"캐주얼·기타":["Among Us","폴가이즈","스팀 인기 신작"]
+};
+const sample={
+"배틀그라운드":[["업데이트","신규 전장 및 플레이 환경 변경 소식","맵 구성과 전투 밸런스, 편의 기능 관련 공지를 확인하는 예시 카드입니다."],["이벤트","기간 한정 이벤트와 보상 안내","게임 내 이벤트 참여 방법과 보상 정보를 소개하는 예시 카드입니다."],["e스포츠","프로 대회와 팀 소식","대회 일정과 경기 결과, 팀 소식을 모아보는 예시 카드입니다."]],
+"발로란트":[["업데이트","요원·맵·무기 패치 노트 정리","요원 밸런스와 맵 변경, 무기 조정 사항을 소개하는 예시 카드입니다."],["e스포츠","발로란트 국제 대회 소식","프로팀 소식과 대회 일정, 경기 결과를 확인하는 예시 카드입니다."],["이벤트","신규 스킨 및 게임 내 이벤트","새로운 꾸미기 콘텐츠와 이벤트 정보를 정리하는 예시 카드입니다."]],
+"마인크래프트":[["업데이트","새로운 블록과 기능 업데이트","게임 버전 변경과 블록, 아이템, 플레이 기능 소식을 정리하는 예시 카드입니다."],["이벤트","커뮤니티 건축 챌린지","유저 창작 콘텐츠와 커뮤니티 이벤트를 소개하는 예시 카드입니다."],["신작·기타","모드와 인기 서버 소식","주목할 만한 모드와 서버 콘텐츠를 소개하는 예시 카드입니다."]]
+};
+let chosenGenre="",chosenGame="";
+const $=id=>document.getElementById(id);
+function chooseGenre(genre){
+ chosenGenre=genre;chosenGame="";
+ document.querySelectorAll(".genre").forEach(b=>b.classList.toggle("active",b.dataset.genre===genre));
+ $("gamePanel").hidden=false;$("newsPanel").hidden=true;
+ $("gameHeading").textContent="02. "+genre+" 게임 선택";
+ $("games").innerHTML=catalog[genre].map(g=>`<button class="game" data-game="${g}"><strong>${g}</strong><small>게임 소식 보기 →</small></button>`).join("");
+ $("games").querySelectorAll(".game").forEach(b=>b.addEventListener("click",()=>chooseGame(b.dataset.game)));
+ $("gamePanel").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+function chooseGame(game){
+ chosenGame=game;$("newsPanel").hidden=false;$("newsHeading").textContent="03. "+game+" 소식";
+ $("search").value="";$("type").value="전체";renderNews();
+ $("newsPanel").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function renderNews(){
+ const data=sample[chosenGame]||[
+ ["업데이트",chosenGame+" 업데이트 및 패치 소식","공식 업데이트와 주요 변경 사항을 모아 보여주는 예시 카드입니다."],
+ ["이벤트",chosenGame+" 이벤트와 커뮤니티 소식","게임 내 이벤트, 커뮤니티 소식과 참여 정보를 소개하는 예시 카드입니다."],
+ ["e스포츠",chosenGame+" 대회 및 주요 소식","관련 대회와 선수·팀 소식을 정리하는 예시 카드입니다."]
+ ];
+ const q=$("search").value.toLowerCase(),type=$("type").value;
+ const filtered=data.filter(x=>(type==="전체"||x[0]===type)&&x.join(" ").toLowerCase().includes(q));
+ $("news").innerHTML=filtered.length?filtered.map((x,i)=>`<article class="news"><div class="meta">${chosenGame} · ${x[0]}</div><h4>${x[1]}</h4><p>${x[2]}</p><div class="foot"><span>데모 콘텐츠</span><span class="label">예시 소식 ${i+1}</span></div></article>`).join(""):'<div class="empty">검색 결과가 없습니다. 다른 검색어를 입력해 보세요.</div>';
+}
+document.querySelectorAll(".genre").forEach(b=>b.addEventListener("click",()=>chooseGenre(b.dataset.genre)));
+$("backGenre").addEventListener("click",()=>{$("gamePanel").hidden=true;$("newsPanel").hidden=true;chosenGenre="";document.querySelectorAll(".genre").forEach(b=>b.classList.remove("active"))});
+$("backGames").addEventListener("click",()=>{$("newsPanel").hidden=true;$("gamePanel").scrollIntoView({behavior:"smooth",block:"start"})});
+$("search").addEventListener("input",renderNews);$("type").addEventListener("change",renderNews);
+</script></body></html>
