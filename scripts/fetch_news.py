@@ -62,6 +62,7 @@ STEAM_APPS = {
     "폴가이즈": 1097150,
 }
 SOURCES = {
+    "배틀그라운드": {"kind": "html", "url": "https://pubg.com/en/news", "domain": "pubg.com", "label": "배틀그라운드 공식 뉴스"},
     "발로란트": {"kind": "html", "url": "https://playvalorant.com/ko-kr/news/", "domain": "playvalorant.com", "label": "발로란트 공식 뉴스"},
     "마인크래프트": {"kind": "rss", "url": "https://www.minecraft.net/en-us/feeds/community-content/rss", "domain": "minecraft.net", "label": "마인크래프트 공식 RSS"},
     "로블록스": {"kind": "html", "url": "https://about.roblox.com/ko/newsroom", "domain": "about.roblox.com", "label": "로블록스 공식 뉴스룸"},
@@ -210,10 +211,15 @@ class Links(HTMLParser):
         self.items = []
         self.current = None
     def handle_starttag(self, tag, attrs):
+        values = dict(attrs)
         if tag.lower() == "a":
-            href = dict(attrs).get("href", "")
+            href = values.get("href", "")
             if href:
-                self.current = [href, ""]
+                self.current = [href, values.get("title", "") or values.get("aria-label", "")]
+        elif tag.lower() == "img" and self.current is not None:
+            alt = values.get("alt", "")
+            if alt:
+                self.current[1] += " " + alt
     def handle_data(self, data):
         if self.current is not None:
             self.current[1] += " " + data
@@ -358,6 +364,12 @@ def collect(game, source, cache):
     for href, title in parser.items:
         full_url = urljoin(source["url"], href)
         path = urlparse(full_url).path.lower()
+        if game == "배틀그라운드":
+            # PUBG cards expose article links as /en/news/<numeric-id>; ignore nav/category links.
+            if not re.search(r"/en/news/\\d+(?:/|$)", path):
+                continue
+            title = re.sub(r"^Image:\\s*", "", title, flags=re.I)
+            title = re.sub(r"\\s+thumbnail$", "", title, flags=re.I).strip()
         if game == "로블록스" and not any(x in path for x in ("/newsroom/", "/news/")):
             continue
         if game == "리그 오브 레전드" and "/news/" not in path:
