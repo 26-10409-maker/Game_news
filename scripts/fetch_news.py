@@ -221,8 +221,8 @@ def category(game, title):
         return "소식"
     if game == "로블록스":
         if any(k in t for k in ("engineering", "엔지니어링", "safety", "안전", "trust", "보안")): return "안전·기술"
+        if any(k in t for k in ("product", "제품", "platform", "플랫폼", "ai", "인수", "acquisition", "acquisitions", "acquires")): return "플랫폼"
         if any(k in t for k in ("community", "커뮤니티", "creator", "크리에이터")): return "커뮤니티"
-        if any(k in t for k in ("product", "제품", "platform", "플랫폼", "ai", "인수")): return "플랫폼"
         return "기업·플랫폼 소식"
     if game == "오버워치 2":
         if any(k in t for k in ("esports", "owcs", "overwatch world cup", "대회")): return "e스포츠"
