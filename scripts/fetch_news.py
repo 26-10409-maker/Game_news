@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fetch game news from official publisher pages and write news.json."""
-import json, re, sys, urllib.request
+import json, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -17,8 +17,15 @@ SOURCES = {
  "리그 오브 레전드": {"kind":"html","url":"https://www.leagueoflegends.com/ko-kr/news/","domain":"leagueoflegends.com","label":"리그 오브 레전드 공식 뉴스"},
 }
 def fetch(url):
- req=urllib.request.Request(url,headers=HEADERS)
- with urllib.request.urlopen(req,timeout=25) as r: return r.read()
+ last_error=None
+ for attempt in range(3):
+  try:
+   req=urllib.request.Request(url,headers=HEADERS)
+   with urllib.request.urlopen(req,timeout=30) as r: return r.read()
+  except Exception as exc:
+   last_error=exc
+   if attempt<2: time.sleep(2*(attempt+1))
+ raise last_error
 class Links(HTMLParser):
  def __init__(self): super().__init__(); self.items=[]; self.cur=None
  def handle_starttag(self,tag,attrs):
