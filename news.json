@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:43:19.182926+00:00",
+  "generated_at": "2026-12-28T18:44:38.179443+00:00",
   "refresh_minutes": 30,
   "language": "ko",
   "ranking_note": "실제 조회수 순위가 아니라 최신성, 업데이트·이벤트·대회 등 제목 신호를 기준으로 계산한 주목도입니다.",
@@ -18,7 +18,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 6.0
+        "interest_score": 5.98
       },
       {
         "game": "에이펙스 레전드",
@@ -31,7 +31,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
         "published": "2026-12-17T12:56:19+00:00",
         "category": "공지",
-        "interest_score": 4.08
+        "interest_score": 4.07
       },
       {
         "game": "에이펙스 레전드",
@@ -44,7 +44,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
         "published": "2026-12-16T18:08:31+00:00",
         "category": "업데이트",
-        "interest_score": 9.81
+        "interest_score": 9.79
       },
       {
         "game": "에이펙스 레전드",
@@ -57,7 +57,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
         "published": "2026-12-16T05:50:51+00:00",
         "category": "공지",
-        "interest_score": 3.63
+        "interest_score": 3.61
       },
       {
         "game": "에이펙스 레전드",
@@ -70,7 +70,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
         "published": "2026-12-16T04:42:46+00:00",
         "category": "업데이트",
-        "interest_score": 9.61
+        "interest_score": 9.6
       },
       {
         "game": "에이펙스 레전드",
@@ -83,7 +83,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
         "published": "2026-12-14T19:24:05+00:00",
         "category": "업데이트",
-        "interest_score": 9.12
+        "interest_score": 9.11
       },
       {
         "game": "에이펙스 레전드",
@@ -96,7 +96,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
         "published": "2026-12-14T17:58:22+00:00",
         "category": "업데이트",
-        "interest_score": 9.1
+        "interest_score": 9.09
       },
       {
         "game": "에이펙스 레전드",
@@ -401,7 +401,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
         "published": "2026-12-16T23:09:53+00:00",
         "category": "업데이트",
-        "interest_score": 9.88
+        "interest_score": 9.86
       },
       {
         "game": "카운터 스트라이크 2",
@@ -414,7 +414,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
         "published": "2026-12-16T23:09:34+00:00",
         "category": "공지",
-        "interest_score": 3.88
+        "interest_score": 3.86
       },
       {
         "game": "카운터 스트라이크 2",
@@ -427,7 +427,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
         "published": "2026-12-12T19:02:20+00:00",
         "category": "e스포츠",
-        "interest_score": 7.42
+        "interest_score": 7.4
       },
       {
         "game": "카운터 스트라이크 2",
@@ -440,7 +440,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072",
         "published": "2026-12-12T12:02:49+00:00",
         "category": "공지",
-        "interest_score": 2.32
+        "interest_score": 2.3
       },
       {
         "game": "카운터 스트라이크 2",
@@ -598,7 +598,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "published": "2026-12-18T17:00:36+00:00",
         "category": "공지",
-        "interest_score": 4.49
+        "interest_score": 4.47
       },
       {
         "game": "콜 오브 듀티",
@@ -611,7 +611,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
         "published": "2026-12-17T22:43:53+00:00",
         "category": "공지",
-        "interest_score": 4.22
+        "interest_score": 4.21
       },
       {
         "game": "콜 오브 듀티",
@@ -795,7 +795,7 @@
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "2026-12-21T17:00:00+00:00",
         "category": "소식",
-        "interest_score": 4.54
+        "interest_score": 4.52
       }
     ],
     "로블록스": [
@@ -929,7 +929,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137134832",
         "published": "2026-12-15T17:30:00+00:00",
         "category": "업데이트",
-        "interest_score": 9.45
+        "interest_score": 9.43
       },
       {
         "game": "테라리아",
@@ -1575,7 +1575,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.87
+        "interest_score": 4.85
       },
       {
         "game": "엘든 링",
@@ -1588,7 +1588,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.85
+        "interest_score": 4.84
       },
       {
         "game": "엘든 링",
@@ -1601,7 +1601,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.77
+        "interest_score": 4.76
       },
       {
         "game": "엘든 링",
@@ -1614,7 +1614,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131190",
         "published": "2026-12-14T22:21:33+00:00",
         "category": "게임 소식",
-        "interest_score": 2.17
+        "interest_score": 2.15
       },
       {
         "game": "엘든 링",
@@ -1627,7 +1627,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
         "published": "2026-12-13T19:26:18+00:00",
         "category": "게임 소식",
-        "interest_score": 1.78
+        "interest_score": 1.76
       },
       {
         "game": "엘든 링",
@@ -1774,7 +1774,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.95
+        "interest_score": 5.94
       },
       {
         "game": "포르자 호라이즌",
@@ -1787,7 +1787,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.57
+        "interest_score": 11.55
       },
       {
         "game": "포르자 호라이즌",
@@ -1800,7 +1800,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748283",
         "published": "2026-12-21T16:00:18+00:00",
         "category": "게임 소식",
-        "interest_score": 4.52
+        "interest_score": 4.51
       },
       {
         "game": "포르자 호라이즌",
@@ -1813,7 +1813,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738446",
         "published": "2026-12-18T18:00:08+00:00",
         "category": "게임 소식",
-        "interest_score": 3.5
+        "interest_score": 3.49
       },
       {
         "game": "포르자 호라이즌",
@@ -1826,7 +1826,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730145",
         "published": "2026-12-17T15:30:22+00:00",
         "category": "게임 소식",
-        "interest_score": 3.12
+        "interest_score": 3.1
       },
       {
         "game": "포르자 호라이즌",
@@ -1839,7 +1839,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120608",
         "published": "2026-12-11T18:00:16+00:00",
         "category": "게임 소식",
-        "interest_score": 1.05
+        "interest_score": 1.04
       },
       {
         "game": "포르자 호라이즌",
@@ -1973,7 +1973,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.93
+        "interest_score": 6.91
       },
       {
         "game": "발더스 게이트 3",
@@ -1986,7 +1986,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.89
+        "interest_score": 6.87
       },
       {
         "game": "발더스 게이트 3",
@@ -1999,7 +1999,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.77
+        "interest_score": 4.76
       },
       {
         "game": "발더스 게이트 3",
@@ -2012,7 +2012,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732958",
         "published": "2026-12-17T18:53:16+00:00",
         "category": "게임 소식",
-        "interest_score": 3.17
+        "interest_score": 3.15
       },
       {
         "game": "발더스 게이트 3",
@@ -2161,6 +2161,19 @@
     "Among Us": [
       {
         "game": "Among Us",
+        "title": "Happy Bean Year 2026!",
+        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "summary": "Break out the bubbly juice and pizza, Crewmates! New Year's Eve is almost here and we couldn't let you ring 2027 in without a little gift. Log in to Among Us now through January 31st, 18:00 UTC to receive a limited edition New Year's 2027 Visor!They're the perfect accessory for shielding your visor from the bright fireworks (like, 2,027 of them) that heralds the new year. And remember to tell you friends so you can all be stylish together. As a reminder, we're still on our vacation and will be back on Jan 4th. If you need any help between now and then just reach out via our helpdesk! Off to find sparklers, Dors",
+        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "translated": true,
+        "translation_status": "original",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
+        "published": "2026-12-28T18:00:38+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.99
+      },
+      {
+        "game": "Among Us",
         "title": "Bean In Review - 2026 Recap",
         "title_ko": "Bean 리뷰 - 2026 요약",
         "summary": "Crewmates!Welcome to the Among Us 2026 Year in Review (Bean-view?). Every year, we take a moment to turn our visors back to the beginning of the year and look at everything we've done together. Thank you for joining us on our exciting journeys this year. Let's see what fun things we got up to:Among Us Story Time!This summer, we were finally released from the shackles of secrecy and announced our brand new narrative adventure, Among Us Story: On Guard.Since the announcement, Operators have tried out the demo, showered our timelines with fan art, and some of you (a whole bunch actually) came to see us in person at PAX West to give it a try.And thanks to all of you, we surpassed 100K wishlists on Steam!!! If you haven't already, wishlist the game to join your fellow Operators seeking vengeance for our beloved Cook (even if they commit crimes against breakfast).We can't wait for you to exper",
@@ -2170,7 +2183,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121255",
         "published": "2026-12-11T21:00:24+00:00",
         "category": "게임 소식",
-        "interest_score": 1.1
+        "interest_score": 1.08
       },
       {
         "game": "Among Us",
@@ -2338,19 +2351,6 @@
         "translation_status": "ok",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721192450",
         "published": "2026-06-05T23:17:27+00:00",
-        "category": "게임 소식",
-        "interest_score": 1
-      },
-      {
-        "game": "Among Us",
-        "title": "The Among Us Show is OUT NOW! 📺",
-        "title_ko": "우리 가운데 쇼가 지금 출시되었습니다! 📺",
-        "summary": "EMERGENCY MEEEEEEETING!!! 🗣️📢The Among Us animated show is OUT NOW on Paramount+, and the first episode is FREE on YouTube. I’m so nervous-excited I’m going to smash my visor against the airlock.This is a show about teamwork and betrayal. Crewmates of a ship transporting Ore+ across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.We’re thrilled to have produced this in partnership with CBS Studios, with Owen Dennis (Infinity Train) as showrunner and Titmouse as the animation studio. Plus, the voices of Yvette Nicole Brown, Kimiko Glenn, Liv Hewson, Ashley Johnson, Wayne Knight, Phil LaMarr, Randall Park, Dan Stevens, Debra Wilson, Elijah Wood, and Patton Oswalt! Thank you. You’re all Crewmates to us. We promise never to vote you out in an Emergency Meeting. ❤️A lot of love and hardwork was put into this, and it’s honestly insane to us",
-        "summary_ko": "긴급 MEEEEEEETING!!! 🗣️📢The Between Us 애니메이션 쇼는 지금 Paramount+에서 시청 가능하며, 첫 번째 에피소드는 YouTube에서 무료로 제공됩니다. 너무 떨려서 에어록에 바이저를 박살낼 것 같아요. 팀워크와 배신에 관한 쇼입니다. 은하계를 가로질러 Ore+를 운반하는 선박의 선원들은 사악한 디자인의 희생자가 되기 전에 임포스터를 근절해야 합니다. 우리는 CBS Studios와 협력하여 이 작품을 제작하게 되어 매우 기쁩니다. Owen Dennis(Infinity Train)는 쇼러너로, Titmouse는 애니메이션 스튜디오로 참여합니다. 또한 Yvette Nicole Brown, Kimiko Glenn, Liv Hewson, Ashley Johnson, Wayne Knight, Phil LaMarr, Randall Park, Dan Stevens, Debra Wilson, Elijah Wood 및 Patton Oswalt의 목소리도 있습니다! 감사합니다. 여러분은 모두 우리의 크루메이트입니다. 우리는 긴급 회의에서 결코 당신을 투표에서 제외시키지 않을 것을 약속합니다. ❤️많은 사랑과 노력이 들어간 작품인데 솔직히 저희로서는 미친 짓입니다",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721192420",
-        "published": "2026-06-05T23:06:43+00:00",
         "category": "게임 소식",
         "interest_score": 1
       }
@@ -2711,6 +2711,19 @@
   "featured": {
     "major": [
       {
+        "game": "Among Us",
+        "title": "Happy Bean Year 2026!",
+        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "summary": "Break out the bubbly juice and pizza, Crewmates! New Year's Eve is almost here and we couldn't let you ring 2027 in without a little gift. Log in to Among Us now through January 31st, 18:00 UTC to receive a limited edition New Year's 2027 Visor!They're the perfect accessory for shielding your visor from the bright fireworks (like, 2,027 of them) that heralds the new year. And remember to tell you friends so you can all be stylish together. As a reminder, we're still on our vacation and will be back on Jan 4th. If you need any help between now and then just reach out via our helpdesk! Off to find sparklers, Dors",
+        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "translated": true,
+        "translation_status": "original",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
+        "published": "2026-12-28T18:00:38+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.99
+      },
+      {
         "game": "발더스 게이트 3",
         "title": "Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой",
         "title_ko": "Astarion 역의 연기자는 Baldur's Gate 3에서 시리즈의 쇼러너를 지원했으며 팬들에게",
@@ -2721,7 +2734,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.93
+        "interest_score": 6.91
       },
       {
         "game": "발더스 게이트 3",
@@ -2734,7 +2747,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.89
+        "interest_score": 6.87
       },
       {
         "game": "포르자 호라이즌",
@@ -2747,7 +2760,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.95
+        "interest_score": 5.94
       },
       {
         "game": "포르자 호라이즌",
@@ -2760,7 +2773,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.57
+        "interest_score": 11.55
       },
       {
         "game": "에이펙스 레전드",
@@ -2773,7 +2786,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 6.0
+        "interest_score": 5.98
       },
       {
         "game": "엘든 링",
@@ -2786,7 +2799,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.87
+        "interest_score": 4.85
       },
       {
         "game": "엘든 링",
@@ -2799,20 +2812,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.85
-      },
-      {
-        "game": "엘든 링",
-        "title": "Steam Global Top Sellers for week of 15 Dec — 22 December 2026",
-        "title_ko": "2026년 12월 15일 ~ 2026년 12월 22일 주간 Steam 글로벌 최고 판매자",
-        "summary": "* ELDEN RING ; * Defilade ; * EA SPORTS FC™ 27 ; * Baldur's Gate 3 ; * Steam Deck ; * Call of Duty®: Modern Warfare® 4 ; * Cyberpunk 2077 ; * HELLDIVERS™ 2 ; * Red Dead Redemption 2 ; * Drunken Goddess Reflux ; * excluding free to play games View top 100 on SteamDB",
-        "summary_ko": "* ELDEN RING ; * 디필라드 ; * EA 스포츠 FC™ 27; * 발더스 게이트 3; * 스팀 데크; * 콜 오브 듀티®: 모던 워페어® 4; * 사이버펑크 2077; * HELLDIVERS™ 2; * 레드 데드 리뎀션 2; * 술취한 여신 역류; * 무료 게임 제외 SteamDB에서 상위 100위권 보기",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
-        "published": "2026-12-22T09:00:00+00:00",
-        "category": "게임 소식",
-        "interest_score": 4.77
+        "interest_score": 4.84
       }
     ],
     "popular": [
@@ -2827,7 +2827,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.57
+        "interest_score": 11.55
       },
       {
         "game": "콜 오브 듀티",
