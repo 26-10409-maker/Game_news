@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:04:21.682472+00:00",
+  "generated_at": "2026-12-28T02:04:48.452790+00:00",
   "refresh_minutes": 30,
   "games": {
     "배틀그라운드": [],
@@ -240,9 +240,10 @@
   },
   "sources": {
     "배틀그라운드": {
-      "name": "PUBG 공식 뉴스",
-      "url": "https://www.pubg.com/en/news/",
-      "status": "empty",
+      "name": "KRAFTON 공식 보도자료(PUBG 관련) ",
+      "url": "https://press.krafton.com/en-US",
+      "status": "error",
+      "message": "HTTP Error 404: Not Found",
       "count": 0
     },
     "발로란트": {
