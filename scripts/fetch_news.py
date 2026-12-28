@@ -12,7 +12,9 @@ SOURCES = {
  "배틀그라운드": {"kind":"html","url":"https://www.pubg.com/en/news/","domain":"pubg.com","label":"PUBG 공식 뉴스"},
  "발로란트": {"kind":"html","url":"https://playvalorant.com/ko-kr/news/","domain":"playvalorant.com","label":"VALORANT 공식 새 소식"},
  "마인크래프트": {"kind":"rss","url":"https://www.minecraft.net/en-us/feeds/community-content/rss","domain":"minecraft.net","label":"Minecraft 공식 RSS"},
- "로블록스": {"kind":"html","url":"https://about.roblox.com/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
+ "로블록스": {"kind":"html","url":"https://about.roblox.com/ko/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
+ "오버워치 2": {"kind":"rss","url":"https://news.blizzard.com/en-us/feed/overwatch","domain":"news.blizzard.com","label":"Overwatch 공식 뉴스 피드"},
+ "리그 오브 레전드": {"kind":"html","url":"https://www.leagueoflegends.com/ko-kr/news/","domain":"leagueoflegends.com","label":"리그 오브 레전드 공식 뉴스"},
 }
 def fetch(url):
  req=urllib.request.Request(url,headers=HEADERS)
@@ -44,6 +46,16 @@ def category(game,title):
   if any(k in t for k in ("snapshot","release","update","출시","업데이트","버전","패치")): return "업데이트"
   if any(k in t for k in ("challenge","event","이벤트","챌린지","축제")): return "커뮤니티"
   return "소식"
+ if game=="오버워치 2":
+  if any(k in t for k in ("esports","owcs","overwatch world cup","대회")): return "e스포츠"
+  if any(k in t for k in ("patch","update","season","시즌","패치","영웅","밸런스")): return "업데이트"
+  if any(k in t for k in ("event","이벤트","보상")): return "이벤트"
+  return "공지"
+ if game=="리그 오브 레전드":
+  if any(k in t for k in ("worlds","msi","lck","esports","e스포츠","대회","챔피언십")): return "e스포츠"
+  if any(k in t for k in ("patch","update","패치","업데이트","밸런스")): return "업데이트"
+  if any(k in t for k in ("event","이벤트","보상","스킨")): return "이벤트"
+  return "공지"
  if game=="로블록스":
   if any(k in t for k in ("engineering","엔지니어링","safety","안전","trust","보안")): return "안전·기술"
   if any(k in t for k in ("community","커뮤니티","creator","크리에이터")): return "커뮤니티"
@@ -72,6 +84,7 @@ def collect(game,s):
   path=urlparse(urljoin(s["url"],href)).path.lower()
   if game in ("배틀그라운드","발로란트") and "/news/" not in path: continue
   if game=="로블록스" and not any(x in path for x in ("/newsroom/","/news/")): continue
+  if game=="리그 오브 레전드" and "/news/" not in path: continue
   rows.append((href,title,"",""))
  return normalize(game,rows,s["url"],s["domain"])
 def main():
