@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T12:53:13.143578+00:00",
+  "generated_at": "2026-12-28T13:59:50.878667+00:00",
   "refresh_minutes": 30,
   "language": "ko",
   "ranking_note": "실제 조회수 순위가 아니라 최신성, 업데이트·이벤트·대회 등 제목 신호를 기준으로 계산한 주목도입니다.",
@@ -18,7 +18,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 6.07
+        "interest_score": 6.05
       },
       {
         "game": "에이펙스 레전드",
@@ -31,7 +31,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
         "published": "2026-12-17T12:56:19+00:00",
         "category": "공지",
-        "interest_score": 4.15
+        "interest_score": 4.13
       },
       {
         "game": "에이펙스 레전드",
@@ -44,7 +44,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
         "published": "2026-12-16T18:08:31+00:00",
         "category": "업데이트",
-        "interest_score": 9.88
+        "interest_score": 9.86
       },
       {
         "game": "에이펙스 레전드",
@@ -57,7 +57,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
         "published": "2026-12-16T05:50:51+00:00",
         "category": "공지",
-        "interest_score": 3.7
+        "interest_score": 3.68
       },
       {
         "game": "에이펙스 레전드",
@@ -70,7 +70,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
         "published": "2026-12-16T04:42:46+00:00",
         "category": "업데이트",
-        "interest_score": 9.68
+        "interest_score": 9.66
       },
       {
         "game": "에이펙스 레전드",
@@ -83,7 +83,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
         "published": "2026-12-14T19:24:05+00:00",
         "category": "업데이트",
-        "interest_score": 9.2
+        "interest_score": 9.18
       },
       {
         "game": "에이펙스 레전드",
@@ -96,7 +96,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
         "published": "2026-12-14T17:58:22+00:00",
         "category": "업데이트",
-        "interest_score": 9.17
+        "interest_score": 9.16
       },
       {
         "game": "에이펙스 레전드",
@@ -401,7 +401,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
         "published": "2026-12-16T23:09:53+00:00",
         "category": "업데이트",
-        "interest_score": 9.95
+        "interest_score": 9.93
       },
       {
         "game": "카운터 스트라이크 2",
@@ -414,7 +414,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
         "published": "2026-12-16T23:09:34+00:00",
         "category": "공지",
-        "interest_score": 3.95
+        "interest_score": 3.93
       },
       {
         "game": "카운터 스트라이크 2",
@@ -427,7 +427,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
         "published": "2026-12-12T19:02:20+00:00",
         "category": "e스포츠",
-        "interest_score": 7.49
+        "interest_score": 7.47
       },
       {
         "game": "카운터 스트라이크 2",
@@ -440,7 +440,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072",
         "published": "2026-12-12T12:02:49+00:00",
         "category": "공지",
-        "interest_score": 2.39
+        "interest_score": 2.37
       },
       {
         "game": "카운터 스트라이크 2",
@@ -598,7 +598,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "published": "2026-12-18T17:00:36+00:00",
         "category": "공지",
-        "interest_score": 4.56
+        "interest_score": 4.54
       },
       {
         "game": "콜 오브 듀티",
@@ -611,7 +611,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
         "published": "2026-12-17T22:43:53+00:00",
         "category": "공지",
-        "interest_score": 4.29
+        "interest_score": 4.28
       },
       {
         "game": "콜 오브 듀티",
@@ -795,7 +795,7 @@
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "2026-12-21T17:00:00+00:00",
         "category": "소식",
-        "interest_score": 4.61
+        "interest_score": 4.59
       }
     ],
     "로블록스": [
@@ -929,7 +929,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137134832",
         "published": "2026-12-15T17:30:00+00:00",
         "category": "업데이트",
-        "interest_score": 9.52
+        "interest_score": 9.5
       },
       {
         "game": "테라리아",
@@ -1575,7 +1575,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.94
+        "interest_score": 4.92
       },
       {
         "game": "엘든 링",
@@ -1588,7 +1588,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.92
+        "interest_score": 4.91
       },
       {
         "game": "엘든 링",
@@ -1601,7 +1601,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.84
+        "interest_score": 4.83
       },
       {
         "game": "엘든 링",
@@ -1614,7 +1614,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131190",
         "published": "2026-12-14T22:21:33+00:00",
         "category": "게임 소식",
-        "interest_score": 2.24
+        "interest_score": 2.22
       },
       {
         "game": "엘든 링",
@@ -1627,7 +1627,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
         "published": "2026-12-13T19:26:18+00:00",
         "category": "게임 소식",
-        "interest_score": 1.85
+        "interest_score": 1.83
       },
       {
         "game": "엘든 링",
@@ -1774,7 +1774,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.02
+        "interest_score": 6.01
       },
       {
         "game": "포르자 호라이즌",
@@ -1787,7 +1787,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.64
+        "interest_score": 11.62
       },
       {
         "game": "포르자 호라이즌",
@@ -1800,7 +1800,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748283",
         "published": "2026-12-21T16:00:18+00:00",
         "category": "게임 소식",
-        "interest_score": 4.6
+        "interest_score": 4.58
       },
       {
         "game": "포르자 호라이즌",
@@ -1813,7 +1813,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738446",
         "published": "2026-12-18T18:00:08+00:00",
         "category": "게임 소식",
-        "interest_score": 3.57
+        "interest_score": 3.56
       },
       {
         "game": "포르자 호라이즌",
@@ -1826,7 +1826,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730145",
         "published": "2026-12-17T15:30:22+00:00",
         "category": "게임 소식",
-        "interest_score": 3.19
+        "interest_score": 3.17
       },
       {
         "game": "포르자 호라이즌",
@@ -1839,7 +1839,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120608",
         "published": "2026-12-11T18:00:16+00:00",
         "category": "게임 소식",
-        "interest_score": 1.12
+        "interest_score": 1.11
       },
       {
         "game": "포르자 호라이즌",
@@ -1965,15 +1965,15 @@
       {
         "game": "발더스 게이트 3",
         "title": "Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой",
-        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "title_ko": "Astarion 역의 연기자는 Baldur's Gate 3에서 시리즈의 쇼러너를 지원했으며 팬들에게",
         "summary": "Исполнитель роли Астариона в Baldur’s Gate 3 Нил Ньюбон выступил в поддержку предстоящего сериала от HBO. В интервью изданию Polygon артист положительно оценил назначение шоураннера Крэйга Мэйзина («Чернобыль», «Одни из нас») на пост руководителя проекта и подтвердил, что авторы экранизации находятся на связи с разработчиками оригинальной игры из Larian Studios. «Я действительно считаю, что Крэйг Мэйзин — отличный выбор на роль руководителя проекта. Я знаю, что он заядлый игрок в D&D и огромный фанат BG3 — он наиграл, кажется, больше 1000 часов или около того. Они уже связались с Larian и консультируются с ними в этом плане. Его сценарий в „Чернобыле“ чертовски гениален. Честно говоря, думаю, это прекрасный выбор», — отметил Ньюбон. Слова актера прозвучали на фоне скептической реакции части игрового сообщества. Ранее поклонники выражали недовольство тем, что студия Larian не участвует на",
-        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
-        "translated": false,
-        "translation_status": "original",
+        "summary_ko": "를 서두르지 말 것을 촉구했습니다. Baldur's Gate 3에서 Astarion의 역할을 맡은 Neil Newbon은 HBO에서 다가오는 시리즈를 지지하는 연설을 했습니다. 아티스트는 Polygon과의 인터뷰에서 쇼러너 Craig Mazin(Chernobyl, The Last of Us)을 프로젝트 매니저로 임명한 것을 긍정적으로 평가했으며 각색 영화의 제작자가 Larian Studios의 원작 게임 개발자와 접촉하고 있음을 확인했습니다. \"저는 Craig Mazin이 프로젝트를 이끌기에 탁월한 선택이라고 진심으로 믿습니다. 저는 그가 열성적인 D&D 플레이어이자 거대한 BG3 팬이라는 것을 압니다. 그는 아마 1000시간 이상 플레이했을 것입니다. 그들은 이미 Larian에게 연락했고 이 점에 관해 그들과 상의하고 있습니다. 체르노빌에서 그의 대본은 정말 훌륭합니다. 솔직히 말해서 저는 그것이 훌륭한 선택이라고 생각합니다.\"라고 Newbon은 말했습니다. 배우의 발언은 게임 커뮤니티 일각에서 회의적인 반응을 보이는 가운데 나왔다. 앞서 팬들은 라리안 스튜디오가 참여하지 않는다는 사실에 불만을 표출한 바 있다.",
+        "translated": true,
+        "translation_status": "ok",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 7.0
+        "interest_score": 6.98
       },
       {
         "game": "발더스 게이트 3",
@@ -1986,7 +1986,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.96
+        "interest_score": 6.94
       },
       {
         "game": "발더스 게이트 3",
@@ -1999,7 +1999,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.84
+        "interest_score": 4.83
       },
       {
         "game": "발더스 게이트 3",
@@ -2012,7 +2012,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732958",
         "published": "2026-12-17T18:53:16+00:00",
         "category": "게임 소식",
-        "interest_score": 3.24
+        "interest_score": 3.22
       },
       {
         "game": "발더스 게이트 3",
@@ -2170,7 +2170,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121255",
         "published": "2026-12-11T21:00:24+00:00",
         "category": "게임 소식",
-        "interest_score": 1.17
+        "interest_score": 1.15
       },
       {
         "game": "Among Us",
@@ -2602,9 +2602,8 @@
     "마인크래프트": {
       "name": "마인크래프트 공식 RSS",
       "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
-      "status": "stale",
-      "count": 1,
-      "message": "최신 수집에 실패해 이전 자료를 표시합니다. The read operation timed out"
+      "status": "ok",
+      "count": 1
     },
     "로블록스": {
       "name": "로블록스 공식 뉴스룸",
@@ -2714,15 +2713,15 @@
       {
         "game": "발더스 게이트 3",
         "title": "Исполнитель роли Астариона поддержал шоураннера сериала по Baldur's Gate 3 и призвал фанатов не спешить с критикой",
-        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "title_ko": "Astarion 역의 연기자는 Baldur's Gate 3에서 시리즈의 쇼러너를 지원했으며 팬들에게",
         "summary": "Исполнитель роли Астариона в Baldur’s Gate 3 Нил Ньюбон выступил в поддержку предстоящего сериала от HBO. В интервью изданию Polygon артист положительно оценил назначение шоураннера Крэйга Мэйзина («Чернобыль», «Одни из нас») на пост руководителя проекта и подтвердил, что авторы экранизации находятся на связи с разработчиками оригинальной игры из Larian Studios. «Я действительно считаю, что Крэйг Мэйзин — отличный выбор на роль руководителя проекта. Я знаю, что он заядлый игрок в D&D и огромный фанат BG3 — он наиграл, кажется, больше 1000 часов или около того. Они уже связались с Larian и консультируются с ними в этом плане. Его сценарий в „Чернобыле“ чертовски гениален. Честно говоря, думаю, это прекрасный выбор», — отметил Ньюбон. Слова актера прозвучали на фоне скептической реакции части игрового сообщества. Ранее поклонники выражали недовольство тем, что студия Larian не участвует на",
-        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
-        "translated": false,
-        "translation_status": "original",
+        "summary_ko": "를 서두르지 말 것을 촉구했습니다. Baldur's Gate 3에서 Astarion의 역할을 맡은 Neil Newbon은 HBO에서 다가오는 시리즈를 지지하는 연설을 했습니다. 아티스트는 Polygon과의 인터뷰에서 쇼러너 Craig Mazin(Chernobyl, The Last of Us)을 프로젝트 매니저로 임명한 것을 긍정적으로 평가했으며 각색 영화의 제작자가 Larian Studios의 원작 게임 개발자와 접촉하고 있음을 확인했습니다. \"저는 Craig Mazin이 프로젝트를 이끌기에 탁월한 선택이라고 진심으로 믿습니다. 저는 그가 열성적인 D&D 플레이어이자 거대한 BG3 팬이라는 것을 압니다. 그는 아마 1000시간 이상 플레이했을 것입니다. 그들은 이미 Larian에게 연락했고 이 점에 관해 그들과 상의하고 있습니다. 체르노빌에서 그의 대본은 정말 훌륭합니다. 솔직히 말해서 저는 그것이 훌륭한 선택이라고 생각합니다.\"라고 Newbon은 말했습니다. 배우의 발언은 게임 커뮤니티 일각에서 회의적인 반응을 보이는 가운데 나왔다. 앞서 팬들은 라리안 스튜디오가 참여하지 않는다는 사실에 불만을 표출한 바 있다.",
+        "translated": true,
+        "translation_status": "ok",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 7.0
+        "interest_score": 6.98
       },
       {
         "game": "발더스 게이트 3",
@@ -2735,7 +2734,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.96
+        "interest_score": 6.94
       },
       {
         "game": "포르자 호라이즌",
@@ -2748,7 +2747,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.02
+        "interest_score": 6.01
       },
       {
         "game": "포르자 호라이즌",
@@ -2761,7 +2760,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.64
+        "interest_score": 11.62
       },
       {
         "game": "에이펙스 레전드",
@@ -2774,7 +2773,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 6.07
+        "interest_score": 6.05
       },
       {
         "game": "엘든 링",
@@ -2787,7 +2786,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.94
+        "interest_score": 4.92
       },
       {
         "game": "엘든 링",
@@ -2800,7 +2799,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.92
+        "interest_score": 4.91
       },
       {
         "game": "엘든 링",
@@ -2813,7 +2812,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.84
+        "interest_score": 4.83
       }
     ],
     "popular": [
@@ -2828,7 +2827,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.64
+        "interest_score": 11.62
       },
       {
         "game": "콜 오브 듀티",
