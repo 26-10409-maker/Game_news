@@ -1,174 +1,17 @@
 {
-  "generated_at": "2026-12-28T02:07:02.904205+00:00",
+  "generated_at": "2026-12-28T02:11:24.549991+00:00",
   "refresh_minutes": 30,
+  "language": "ko",
   "games": {
-    "배틀그라운드": [
-      {
-        "game": "배틀그라운드",
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
-        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754117",
-        "published": "2026-12-23T07:00:14+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
-        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
-        "published": "2026-12-16T07:00:10+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "2027 PUBG Esports: New Competition, New Stories",
-        "summary": "Hello, PUBG Esports fans!2026 was the first year of PUBG Esports' switch from FPP to TPP. In the new competitive environment, players showed off a wide range of strategies and plays, and PUBG Esports saw the potential for the game and esports to grow together.2027 is the year we push that potential even further. Here's",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125385",
-        "published": "2026-12-13T08:08:14+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026 Grand Finals Day 3 is LIVE!!",
-        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123532",
-        "published": "2026-12-12T16:00:23+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026 Grand Finals Day 2 is LIVE!!",
-        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
-        "published": "2026-12-11T15:09:24+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
-        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
-        "published": "2026-12-09T07:00:42+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Grand Finals Participants Revealed!",
-        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588005",
-        "published": "2026-12-07T16:02:42+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
-        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
-        "published": "2026-12-06T10:09:16+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
-        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
-        "published": "2026-12-05T08:00:17+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
-        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
-        "published": "2026-12-03T20:58:47+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
-        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
-        "published": "2026-12-02T21:59:08+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
-        "summary": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, у",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567567730",
-        "published": "2026-12-02T09:17:39+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
-        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
-        "published": "2026-12-02T08:35:16+00:00",
-        "category": "e스포츠"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
-        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
-        "published": "2026-12-02T07:00:22+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "Special Drops - December 2026",
-        "summary": "Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
-        "published": "2026-12-02T05:00:16+00:00",
-        "category": "이벤트"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "Community Custom Games return on Saturday!",
-        "summary": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.Tune in live on Twitch: Join the games, squad up with the community, and follow the broadcast for your chance to w",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
-        "published": "2026-12-01T18:00:39+00:00",
-        "category": "공지"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "Map Service Report - Update 44.2",
-        "summary": "{STEAM_CLAN_IMAGE}/27971017/c6c8adc4d5670ed2aab016cc334af385eb01a5f7.png Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
-        "published": "2026-12-01T06:00:03+00:00",
-        "category": "업데이트"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "December Store Update 2026",
-        "summary": "Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
-        "published": "2026-12-01T06:00:02+00:00",
-        "category": "업데이트"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "Patch Notes - Update 44.2",
-        "summary": "Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002003",
-        "published": "2026-12-01T06:00:01+00:00",
-        "category": "업데이트"
-      },
-      {
-        "game": "배틀그라운드",
-        "title": "THE SQUAD feat. IVE",
-        "summary": "Read the full announcement here!",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001868",
-        "published": "2026-12-01T05:00:57+00:00",
-        "category": "공지"
-      }
-    ],
+    "배틀그라운드": [],
     "발로란트": [
       {
         "game": "발로란트",
         "title": "개발자 블로그 2026-12-16T16:00:00.000Z 멋진 한 해를 보내며: 발로란트 개발 팀에서 전하는 즐거운 연말 인사! 2026년 한 해 동안 발로란트를 플레이해 주셔서 감사드리며, V27을 간략하게 미리 살펴봅니다.",
+        "title_ko": "개발자 블로그 2026-12-16T16:00:00.000Z 멋진 한 해를 보내며: 발로란트 개발 팀에서 전하는 즐거운 연말 인사! 2026년 한 해 동안 발로란트를 플레이해 주셔서 감사드리며, V27을 간략하게 미리 살펴봅니다.",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team",
         "published": "",
         "category": "공지"
@@ -176,7 +19,10 @@
       {
         "game": "발로란트",
         "title": "게임 업데이트 2026-12-11T04:00:00.000Z OPERATION NIGHTFALL 트레일러를 시청하고 신규 플레이어 카드를 획득하세요. 트레일러를 시청하고 이메일을 등록해 야간 질주 플레이어 카드를 획득하세요.",
+        "title_ko": "게임 업데이트 2026-12-11T04:00:00.000Z OPERATION NIGHTFALL 트레일러를 시청하고 신규 플레이어 카드를 획득하세요. 트레일러를 시청하고 이메일을 등록해 야간 질주 플레이어 카드를 획득하세요.",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://playvalorant.com/ko-kr/news/game-updates/watch-the-operation-nightfall-trailer-and-claim-a-new-player-card",
         "published": "",
         "category": "업데이트"
@@ -186,7 +32,10 @@
       {
         "game": "마인크래프트",
         "title": "Join the Snowball Showdown",
+        "title_ko": "눈덩이 대결에 참여하세요",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "Mon, 21 Dec 2026 17:00:00 Z",
         "category": "소식"
@@ -196,7 +45,10 @@
       {
         "game": "로블록스",
         "title": "뉴스 Roblox, Customuse 및 Flowstate 인수를 통해 AI 역량 확대 더 보기",
+        "title_ko": "뉴스 Roblox, Customuse 및 Flowstate 인수를 통해 AI 역량 확대 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -204,7 +56,10 @@
       {
         "game": "로블록스",
         "title": "공학 로블록스 리얼리티의 첫 번째 플레이어 미리보기 속으로 더 보기",
+        "title_ko": "공학 로블록스 리얼리티의 첫 번째 플레이어 미리보기 속으로 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/inside-roblox-realitys-first-player-preview",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -212,7 +67,10 @@
       {
         "game": "로블록스",
         "title": "커뮤니티 로블록스, e스포츠 재단과 파트너십 체결… ‘RIVALS’를 e스포츠 네이션스 컵에 선보여 더 보기",
+        "title_ko": "커뮤니티 로블록스, e스포츠 재단과 파트너십 체결… ‘RIVALS’를 e스포츠 네이션스 컵에 선보여 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/roblox-partners-with-esports-foundation-brings-rivals-to-esports-nations-cup",
         "published": "",
         "category": "커뮤니티"
@@ -220,7 +78,10 @@
       {
         "game": "로블록스",
         "title": "안전 + 예의 연말연시 부모 가이드: 이번 시즌 아이들이 안전하게 놀 수 있도록 준비하기 더 보기",
+        "title_ko": "안전 + 예의 연말연시 부모 가이드: 이번 시즌 아이들이 안전하게 놀 수 있도록 준비하기 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/holiday-parent-guide-setting-kids-up-for-safe-play-this-season",
         "published": "",
         "category": "안전·기술"
@@ -228,7 +89,10 @@
       {
         "game": "로블록스",
         "title": "뉴스 2026 로블록스 리플레이: 로블록스 플레이어들이 검색하고, 스타일링하고, 시청한 모든 것 그리고 앞으로의 전망 더 보기",
+        "title_ko": "뉴스 2026 로블록스 리플레이: 로블록스 플레이어들이 검색하고, 스타일링하고, 시청한 모든 것 그리고 앞으로의 전망 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -236,7 +100,10 @@
       {
         "game": "로블록스",
         "title": "당사가 특별히 설계한 테스트 환경에서, 각 검토는 독립적으로 분리된 예시 하위 에이전트와 다중 공급자 모델 의회를 통해 분산되어 진행되며, 결과를 검증한 후 인라인으로 의견을 제시하고 엔지니어의 피드백을 통해 학습합니다. 공학 2부: 코드 리뷰 에이전트의 구축, 검증 및 확장 방법 더 보기",
+        "title_ko": "당사가 특별히 설계한 테스트 환경에서, 각 검토는 독립적으로 분리된 예시 하위 에이전트와 다중 공급자 모델 의회를 통해 분산되어 진행되며, 결과를 검증한 후 인라인으로 의견을 제시하고 엔지니어의 피드백을 통해 학습합니다. 공학 2부: 코드 리뷰 에이전트의 구축, 검증 및 확장 방법 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/part-2-how-we-build-verify-and-scale-the-code-review-agent",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -244,7 +111,10 @@
       {
         "game": "로블록스",
         "title": "공학 로블록스가 AI를 활용해 매주 3만 건의 코드 변경 사항을 검토하는 방법 더 보기",
+        "title_ko": "공학 로블록스가 AI를 활용해 매주 3만 건의 코드 변경 사항을 검토하는 방법 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -252,7 +122,10 @@
       {
         "game": "로블록스",
         "title": "뉴스 미국 및 그 외 지역을 위한 빌드 확장 더 보기",
+        "title_ko": "뉴스 미국 및 그 외 지역을 위한 빌드 확장 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
         "published": "",
         "category": "기업·플랫폼 소식"
@@ -260,7 +133,10 @@
       {
         "game": "로블록스",
         "title": "커뮤니티 이번 주 로블록스에서 출시되는 라이엇 게임즈의 신작들 더 보기",
+        "title_ko": "커뮤니티 이번 주 로블록스에서 출시되는 라이엇 게임즈의 신작들 더 보기",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://about.roblox.com/ko/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox",
         "published": "",
         "category": "커뮤니티"
@@ -270,7 +146,10 @@
       {
         "game": "오버워치 2",
         "title": "Crack the Case in Overwatch Season 6: Chasing Shadows",
+        "title_ko": "Overwatch 시즌 6: Chasing Shadows의 사건 해결",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
         "published": "",
         "category": "업데이트"
@@ -278,7 +157,10 @@
       {
         "game": "오버워치 2",
         "title": "Director’s Take: 5v5 and 6v6, Better Together",
+        "title_ko": "감독의 의견: 5대5 및 6대6, 함께하면 더 좋음",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24316733/directors-take-5v5-and-6v6-better-together",
         "published": "",
         "category": "공지"
@@ -286,7 +168,10 @@
       {
         "game": "오버워치 2",
         "title": "Reign of Talon – S5 Midcycle Sets Up the Showdown",
+        "title_ko": "Reign of Talon – S5 Midcycle이 대결을 준비합니다.",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown",
         "published": "",
         "category": "공지"
@@ -294,15 +179,21 @@
       {
         "game": "오버워치 2",
         "title": "Weekly(ish) Recall: Double The Doki",
+        "title_ko": "주간 리콜: Double The Doki",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24304078/weekly-ish-recall-double-the-doki",
         "published": "",
         "category": "공지"
       },
       {
         "game": "오버워치 2",
-        "title": "Feed Your Hunger in Reign of Talon – Season 5: A Grim Doctrine Doctrine emerges from the frozen depths of Grímsvötn as Halloween madness rises from the grave, and the Reign of Talo",
+        "title": "Feed Your Hunger in Reign of Talon – Season 5: A Grim Doctrine Doctrine emerges from the frozen depths of Grímsvötn as Halloween madness rises from the grave, and the Reign of Talon races toward its thrilling conclusion.",
+        "title_ko": "Reign of Talon에서 배고픔을 달래세요 – 시즌 5: 할로윈의 광기가 무덤에서 솟아오르고 Talon의 통치가 스릴 넘치는 결말을 향해 달려가면서 그림스뵈튼의 얼어붙은 깊은 곳에서 암울한 교리가 등장합니다.",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24303008/feed-your-hunger-in-reign-of-talon-season-5-a-grim-doctrine",
         "published": "",
         "category": "업데이트"
@@ -310,7 +201,10 @@
       {
         "game": "오버워치 2",
         "title": "Questwatch: Bringing Our Wish To Life Questwatch was a dream come true for members of the team, and here is a short look at the items made to raise money for Make-A-Wish!",
+        "title_ko": "Questwatch: 우리의 소원을 현실로 만들기 Questwatch는 팀원들의 꿈이 현실이 된 것입니다. 여기 Make-A-Wish를 위한 기금 마련을 위해 만든 아이템을 간략히 살펴보겠습니다!",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24302545/questwatch-bringing-our-wish-to-life",
         "published": "",
         "category": "공지"
@@ -318,7 +212,10 @@
       {
         "game": "오버워치 2",
         "title": "Sink your teeth into Overwatch's BlizzCon Reveals! Overwatch brings a new Hero, map, musical performances, esports, and more to BlizzCon 2026!",
+        "title_ko": "Overwatch의 BlizzCon 공개에 이빨을 담그십시오! 오버워치는 BlizzCon 2026에서 새로운 영웅, 지도, 음악 공연, e스포츠 등을 선보입니다!",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24294376/sink-your-teeth-into-overwatch-s-blizzcon-reveals",
         "published": "",
         "category": "e스포츠"
@@ -326,31 +223,43 @@
       {
         "game": "오버워치 2",
         "title": "Season 4 Midcycle Takes You To The BlizzCon Stage! We come together in Team Drives and at BlizzCon for the Overwatch World Cup, Team 4 panels, QuestWatch, and more.",
+        "title_ko": "시즌 4 미드사이클이 여러분을 블리즈컨 무대로 안내합니다! 우리는 오버워치 월드컵, 팀 4 패널, QuestWatch 등을 위해 팀 드라이브와 BlizzCon에 함께 모였습니다.",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24295392/season-4-midcycle-takes-you-to-the-blizzcon-stage",
         "published": "",
         "category": "e스포츠"
       },
       {
         "game": "오버워치 2",
-        "title": "Director's Take: Battle Pass Revamp Your seasonal adventures just got a personalized upgrade! Join Game Director Aaron Keller and Product Director Chris McCabe for a crash course o",
+        "title": "Director's Take: Battle Pass Revamp Your seasonal adventures just got a personalized upgrade! Join Game Director Aaron Keller and Product Director Chris McCabe for a crash course on the new Battle Pass system.",
+        "title_ko": "감독의 의견: 배틀패스 개편 시즌별 모험이 개인화된 업그레이드를 받았습니다! 게임 디렉터 Aaron Keller와 제품 디렉터 Chris McCabe와 함께 새로운 배틀 패스 시스템에 대한 집중 강좌를 들어보세요.",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24296053/director-s-take-battle-pass-revamp",
         "published": "",
         "category": "업데이트"
       },
       {
         "game": "오버워치 2",
-        "title": "Reign of Talon – Season 4: Heroes of Busan Brings Out the Best D.Mon enters the fight as the newest Tank Hero to defend Busan in a season built to bring out the Hero in each other ",
+        "title": "Reign of Talon – Season 4: Heroes of Busan Brings Out the Best D.Mon enters the fight as the newest Tank Hero to defend Busan in a season built to bring out the Hero in each other on the battlefield!",
+        "title_ko": "Reign of Talon – 시즌 4: 부산의 영웅들이 최고의 능력을 발휘합니다. D.Mon은 전장에서 서로의 영웅을 이끌어내기 위해 만들어진 시즌에서 부산을 방어할 최신 탱크 영웅으로 전투에 참여합니다!",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24295381/reign-of-talon-season-4-heroes-of-busan-brings-out-the-best",
         "published": "",
         "category": "업데이트"
       },
       {
         "game": "오버워치 2",
-        "title": "Weekly Recall: Neon Junction AMA Recap Want to learn the inner secrets and inspirations behind our newest Hybrid map? Hop on the payload as we take you through the worldbuilding te",
+        "title": "Weekly Recall: Neon Junction AMA Recap Want to learn the inner secrets and inspirations behind our newest Hybrid map? Hop on the payload as we take you through the worldbuilding team's answers to community questions. Watch out for the bees!",
+        "title_ko": "주간 회상: Neon Junction AMA 요약 최신 하이브리드 지도 뒤에 숨겨진 비밀과 영감을 알고 싶으십니까? 커뮤니티 질문에 대한 세계 건설 팀의 답변을 안내하는 페이로드에 올라타세요. 꿀벌을 조심하세요!",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24293050/weekly-recall-neon-junction-ama-recap",
         "published": "",
         "category": "공지"
@@ -358,7 +267,10 @@
       {
         "game": "오버워치 2",
         "title": "Celebrate BlizzCon® 2026 With a Hoard of In-game Items Shop the BlizzCon Digital Bundles on Battle.net, available now through September 28.",
+        "title_ko": "다양한 게임 내 아이템으로 BlizzCon® 2026을 축하하세요 지금부터 9월 28일까지 Battle.net에서 BlizzCon 디지털 번들을 구매하세요.",
         "summary": "",
+        "summary_ko": "",
+        "translated": true,
         "url": "https://overwatch.blizzard.com/news/24272113/celebrate-blizzcon-2026-with-a-hoard-of-in-game-items",
         "published": "",
         "category": "공지"
@@ -368,7 +280,10 @@
       {
         "game": "리그 오브 레전드",
         "title": "개발자 블로그 2026-12-18T16:00:00.000Z [개발 인사이드] 랭크 질주 1월 랭크 등반을 시작하기 전에 알아야 할 내용을 정리했습니다.",
+        "title_ko": "개발자 블로그 2026-12-18T16:00:00.000Z [개발 인사이드] 랭크 질주 1월 랭크 등반을 시작하기 전에 알아야 할 내용을 정리했습니다.",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://www.leagueoflegends.com/ko-kr/news/dev/dev-ranked-rush",
         "published": "",
         "category": "공지"
@@ -376,7 +291,10 @@
       {
         "game": "리그 오브 레전드",
         "title": "공지 2026-12-10T02:00:00.000Z 2026 LoL 겨울 이벤트! 겨울 협곡에 펼쳐지는 다양한 이벤트를 확인하세요",
+        "title_ko": "공지 2026-12-10T02:00:00.000Z 2026 LoL 겨울 이벤트! 겨울 협곡에 펼쳐지는 다양한 이벤트를 확인하세요",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://www.leagueoflegends.com/ko-kr/news/notices/2026-winter-event-kr",
         "published": "",
         "category": "이벤트"
@@ -384,7 +302,10 @@
       {
         "game": "리그 오브 레전드",
         "title": "공지 2026-12-10T01:00:00.000Z 26.24 패치 상점 소식 26.24 상점 소식이 도착했습니다!",
+        "title_ko": "공지 2026-12-10T01:00:00.000Z 26.24 패치 상점 소식 26.24 상점 소식이 도착했습니다!",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://www.leagueoflegends.com/ko-kr/news/notices/26-24-patch-store-news/",
         "published": "",
         "category": "업데이트"
@@ -392,7 +313,10 @@
       {
         "game": "리그 오브 레전드",
         "title": "게임 업데이트 2026-12-08T19:00:00.000Z 리그 오브 레전드 26.24 패치 노트 2026년 마지막 패치에 오신 것을 환영합니다!",
+        "title_ko": "게임 업데이트 2026-12-08T19:00:00.000Z 리그 오브 레전드 26.24 패치 노트 2026년 마지막 패치에 오신 것을 환영합니다!",
         "summary": "",
+        "summary_ko": "",
+        "translated": false,
         "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-24-notes",
         "published": "",
         "category": "업데이트"
@@ -401,31 +325,31 @@
   },
   "sources": {
     "배틀그라운드": {
-      "name": "Steam 공식 게임 뉴스 API(PUBG 개발사 공지)",
+      "name": "배틀그라운드 공식 Steam 뉴스",
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=578080&count=20&maxlength=500&format=json",
-      "status": "ok",
-      "count": 20
+      "status": "empty",
+      "count": 0
     },
     "발로란트": {
-      "name": "VALORANT 공식 새 소식",
+      "name": "발로란트 공식 뉴스",
       "url": "https://playvalorant.com/ko-kr/news/",
       "status": "ok",
       "count": 2
     },
     "마인크래프트": {
-      "name": "Minecraft 공식 RSS",
+      "name": "마인크래프트 공식 RSS",
       "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
       "status": "ok",
       "count": 1
     },
     "로블록스": {
-      "name": "Roblox 공식 뉴스룸",
+      "name": "로블록스 공식 뉴스룸",
       "url": "https://about.roblox.com/ko/newsroom",
       "status": "ok",
       "count": 9
     },
     "오버워치 2": {
-      "name": "Overwatch 공식 뉴스",
+      "name": "오버워치 2 공식 뉴스",
       "url": "https://overwatch.blizzard.com/en-us/news/",
       "status": "ok",
       "count": 12
