@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 
 HEADERS = {"User-Agent": "GG-News-Bot/1.0"}
 SOURCES = {
- "배틀그라운드": {"kind":"html","url":"https://press.krafton.com/PUBG/Focus/press-releases","domain":"press.krafton.com","label":"KRAFTON PUBG 공식 보도자료"},
+ "배틀그라운드": {"kind":"steam","url":"https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=578080&count=20&maxlength=500&format=json","domain":"steam","label":"Steam 공식 게임 뉴스 API(PUBG 개발사 공지)"},
  "발로란트": {"kind":"html","url":"https://playvalorant.com/ko-kr/news/","domain":"playvalorant.com","label":"VALORANT 공식 새 소식"},
  "마인크래프트": {"kind":"rss","url":"https://www.minecraft.net/en-us/feeds/community-content/rss","domain":"minecraft.net","label":"Minecraft 공식 RSS"},
  "로블록스": {"kind":"html","url":"https://about.roblox.com/ko/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
@@ -74,6 +74,13 @@ def normalize(game,entries,base,domain):
   if len(out)>=24: break
  return out
 def collect(game,s):
+ if s["kind"]=="steam":
+  payload=json.loads(fetch(s["url"]).decode("utf-8")); rows=[]
+  for item in payload.get("appnews",{}).get("newsitems",[]):
+   stamp=item.get("date","")
+   if isinstance(stamp,(int,float)): stamp=datetime.fromtimestamp(stamp,timezone.utc).isoformat()
+   rows.append((item.get("url",""),item.get("title",""),item.get("contents",""),stamp))
+  return normalize(game,rows,s["url"],s["domain"])
  if s["kind"]=="rss":
   root=ET.fromstring(fetch(s["url"])); rows=[]
   for item in root.findall(".//item"):
