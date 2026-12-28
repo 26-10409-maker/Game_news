@@ -366,10 +366,10 @@ def collect(game, source, cache):
         path = urlparse(full_url).path.lower()
         if game == "배틀그라운드":
             # PUBG cards expose article links as /en/news/<numeric-id>; ignore nav/category links.
-            if not re.search(r"/en/news/\\d+(?:/|$)", path):
+            if not re.search(r"/en/news/\d+(?:/|$)", path):
                 continue
-            title = re.sub(r"^Image:\\s*", "", title, flags=re.I)
-            title = re.sub(r"\\s+thumbnail$", "", title, flags=re.I).strip()
+            title = re.sub(r"^Image:\s*", "", title, flags=re.I)
+            title = re.sub(r"\s+thumbnail$", "", title, flags=re.I).strip()
         if game == "로블록스" and not any(x in path for x in ("/newsroom/", "/news/")):
             continue
         if game == "리그 오브 레전드" and "/news/" not in path:
