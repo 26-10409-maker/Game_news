@@ -1,0 +1,279 @@
+{
+  "generated_at": "2026-12-28T02:04:21.682472+00:00",
+  "refresh_minutes": 30,
+  "games": {
+    "배틀그라운드": [],
+    "발로란트": [
+      {
+        "game": "발로란트",
+        "title": "개발자 블로그 2026-12-16T16:00:00.000Z 멋진 한 해를 보내며: 발로란트 개발 팀에서 전하는 즐거운 연말 인사! 2026년 한 해 동안 발로란트를 플레이해 주셔서 감사드리며, V27을 간략하게 미리 살펴봅니다.",
+        "summary": "",
+        "url": "https://playvalorant.com/ko-kr/news/dev/gg-wp-happy-holidays-from-the-valorant-dev-team",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "발로란트",
+        "title": "게임 업데이트 2026-12-11T04:00:00.000Z OPERATION NIGHTFALL 트레일러를 시청하고 신규 플레이어 카드를 획득하세요. 트레일러를 시청하고 이메일을 등록해 야간 질주 플레이어 카드를 획득하세요.",
+        "summary": "",
+        "url": "https://playvalorant.com/ko-kr/news/game-updates/watch-the-operation-nightfall-trailer-and-claim-a-new-player-card",
+        "published": "",
+        "category": "업데이트"
+      }
+    ],
+    "마인크래프트": [
+      {
+        "game": "마인크래프트",
+        "title": "Join the Snowball Showdown",
+        "summary": "",
+        "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
+        "published": "Mon, 21 Dec 2026 17:00:00 Z",
+        "category": "소식"
+      }
+    ],
+    "로블록스": [
+      {
+        "game": "로블록스",
+        "title": "뉴스 Roblox, Customuse 및 Flowstate 인수를 통해 AI 역량 확대 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/roblox-expands-ai-capabilities-through-acquisition-of-customuse-and-flowstate",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "공학 로블록스 리얼리티의 첫 번째 플레이어 미리보기 속으로 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/inside-roblox-realitys-first-player-preview",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "커뮤니티 로블록스, e스포츠 재단과 파트너십 체결… ‘RIVALS’를 e스포츠 네이션스 컵에 선보여 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/roblox-partners-with-esports-foundation-brings-rivals-to-esports-nations-cup",
+        "published": "",
+        "category": "커뮤니티"
+      },
+      {
+        "game": "로블록스",
+        "title": "안전 + 예의 연말연시 부모 가이드: 이번 시즌 아이들이 안전하게 놀 수 있도록 준비하기 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/holiday-parent-guide-setting-kids-up-for-safe-play-this-season",
+        "published": "",
+        "category": "안전·기술"
+      },
+      {
+        "game": "로블록스",
+        "title": "뉴스 2026 로블록스 리플레이: 로블록스 플레이어들이 검색하고, 스타일링하고, 시청한 모든 것 그리고 앞으로의 전망 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "당사가 특별히 설계한 테스트 환경에서, 각 검토는 독립적으로 분리된 예시 하위 에이전트와 다중 공급자 모델 의회를 통해 분산되어 진행되며, 결과를 검증한 후 인라인으로 의견을 제시하고 엔지니어의 피드백을 통해 학습합니다. 공학 2부: 코드 리뷰 에이전트의 구축, 검증 및 확장 방법 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/part-2-how-we-build-verify-and-scale-the-code-review-agent",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "공학 로블록스가 AI를 활용해 매주 3만 건의 코드 변경 사항을 검토하는 방법 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/how-roblox-uses-ai-to-review-30000-code-changes-a-week",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "뉴스 미국 및 그 외 지역을 위한 빌드 확장 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+        "published": "",
+        "category": "기업·플랫폼 소식"
+      },
+      {
+        "game": "로블록스",
+        "title": "커뮤니티 이번 주 로블록스에서 출시되는 라이엇 게임즈의 신작들 더 보기",
+        "summary": "",
+        "url": "https://about.roblox.com/ko/newsroom/2026/12/new-riot-games-titles-now-available-on-roblox",
+        "published": "",
+        "category": "커뮤니티"
+      }
+    ],
+    "오버워치 2": [
+      {
+        "game": "오버워치 2",
+        "title": "Crack the Case in Overwatch Season 6: Chasing Shadows",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
+        "published": "",
+        "category": "업데이트"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Director’s Take: 5v5 and 6v6, Better Together",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24316733/directors-take-5v5-and-6v6-better-together",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Reign of Talon – S5 Midcycle Sets Up the Showdown",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24303010/reign-of-talon-s5-midcycle-sets-up-the-showdown",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Weekly(ish) Recall: Double The Doki",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24304078/weekly-ish-recall-double-the-doki",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Feed Your Hunger in Reign of Talon – Season 5: A Grim Doctrine Doctrine emerges from the frozen depths of Grímsvötn as Halloween madness rises from the grave, and the Reign of Talo",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24303008/feed-your-hunger-in-reign-of-talon-season-5-a-grim-doctrine",
+        "published": "",
+        "category": "업데이트"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Questwatch: Bringing Our Wish To Life Questwatch was a dream come true for members of the team, and here is a short look at the items made to raise money for Make-A-Wish!",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24302545/questwatch-bringing-our-wish-to-life",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Sink your teeth into Overwatch's BlizzCon Reveals! Overwatch brings a new Hero, map, musical performances, esports, and more to BlizzCon 2026!",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24294376/sink-your-teeth-into-overwatch-s-blizzcon-reveals",
+        "published": "",
+        "category": "e스포츠"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Season 4 Midcycle Takes You To The BlizzCon Stage! We come together in Team Drives and at BlizzCon for the Overwatch World Cup, Team 4 panels, QuestWatch, and more.",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24295392/season-4-midcycle-takes-you-to-the-blizzcon-stage",
+        "published": "",
+        "category": "e스포츠"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Director's Take: Battle Pass Revamp Your seasonal adventures just got a personalized upgrade! Join Game Director Aaron Keller and Product Director Chris McCabe for a crash course o",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24296053/director-s-take-battle-pass-revamp",
+        "published": "",
+        "category": "업데이트"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Reign of Talon – Season 4: Heroes of Busan Brings Out the Best D.Mon enters the fight as the newest Tank Hero to defend Busan in a season built to bring out the Hero in each other ",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24295381/reign-of-talon-season-4-heroes-of-busan-brings-out-the-best",
+        "published": "",
+        "category": "업데이트"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Weekly Recall: Neon Junction AMA Recap Want to learn the inner secrets and inspirations behind our newest Hybrid map? Hop on the payload as we take you through the worldbuilding te",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24293050/weekly-recall-neon-junction-ama-recap",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Celebrate BlizzCon® 2026 With a Hoard of In-game Items Shop the BlizzCon Digital Bundles on Battle.net, available now through September 28.",
+        "summary": "",
+        "url": "https://overwatch.blizzard.com/news/24272113/celebrate-blizzcon-2026-with-a-hoard-of-in-game-items",
+        "published": "",
+        "category": "공지"
+      }
+    ],
+    "리그 오브 레전드": [
+      {
+        "game": "리그 오브 레전드",
+        "title": "개발자 블로그 2026-12-18T16:00:00.000Z [개발 인사이드] 랭크 질주 1월 랭크 등반을 시작하기 전에 알아야 할 내용을 정리했습니다.",
+        "summary": "",
+        "url": "https://www.leagueoflegends.com/ko-kr/news/dev/dev-ranked-rush",
+        "published": "",
+        "category": "공지"
+      },
+      {
+        "game": "리그 오브 레전드",
+        "title": "공지 2026-12-10T02:00:00.000Z 2026 LoL 겨울 이벤트! 겨울 협곡에 펼쳐지는 다양한 이벤트를 확인하세요",
+        "summary": "",
+        "url": "https://www.leagueoflegends.com/ko-kr/news/notices/2026-winter-event-kr",
+        "published": "",
+        "category": "이벤트"
+      },
+      {
+        "game": "리그 오브 레전드",
+        "title": "공지 2026-12-10T01:00:00.000Z 26.24 패치 상점 소식 26.24 상점 소식이 도착했습니다!",
+        "summary": "",
+        "url": "https://www.leagueoflegends.com/ko-kr/news/notices/26-24-patch-store-news/",
+        "published": "",
+        "category": "업데이트"
+      },
+      {
+        "game": "리그 오브 레전드",
+        "title": "게임 업데이트 2026-12-08T19:00:00.000Z 리그 오브 레전드 26.24 패치 노트 2026년 마지막 패치에 오신 것을 환영합니다!",
+        "summary": "",
+        "url": "https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-24-notes",
+        "published": "",
+        "category": "업데이트"
+      }
+    ]
+  },
+  "sources": {
+    "배틀그라운드": {
+      "name": "PUBG 공식 뉴스",
+      "url": "https://www.pubg.com/en/news/",
+      "status": "empty",
+      "count": 0
+    },
+    "발로란트": {
+      "name": "VALORANT 공식 새 소식",
+      "url": "https://playvalorant.com/ko-kr/news/",
+      "status": "ok",
+      "count": 2
+    },
+    "마인크래프트": {
+      "name": "Minecraft 공식 RSS",
+      "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
+      "status": "ok",
+      "count": 1
+    },
+    "로블록스": {
+      "name": "Roblox 공식 뉴스룸",
+      "url": "https://about.roblox.com/ko/newsroom",
+      "status": "ok",
+      "count": 9
+    },
+    "오버워치 2": {
+      "name": "Overwatch 공식 뉴스",
+      "url": "https://overwatch.blizzard.com/en-us/news/",
+      "status": "ok",
+      "count": 12
+    },
+    "리그 오브 레전드": {
+      "name": "리그 오브 레전드 공식 뉴스",
+      "url": "https://www.leagueoflegends.com/ko-kr/news/",
+      "status": "ok",
+      "count": 4
+    }
+  }
+}
