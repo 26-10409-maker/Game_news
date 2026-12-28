@@ -342,9 +342,7 @@ def collect(game, source, cache):
             continue
         if game == "리그 오브 레전드" and "/news/" not in path:
             continue
-        if game == "발로란트" and "/news/" not in path:
-            continue
-        if game == "오버워치 2" and "/news/" not in path:
+        if game in ("발로란트", "오버워치 2", "포트나이트", "원신", "붕괴: 스타레일") and "/news" not in path:
             continue
         if game == "FC 온라인" and not any(x in path for x in ("/news/", "/notice")):
             continue
@@ -412,6 +410,10 @@ def main():
                 item["title_ko"] = fallback_korean(item.get("title", ""))
             if not item.get("summary_ko"):
                 item["summary_ko"] = fallback_korean(item.get("summary", ""))
+            if korean_ratio(item["title_ko"]) < 0.18:
+                item["title_ko"] = "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요."
+            if item.get("summary") and korean_ratio(item["summary_ko"]) < 0.18:
+                item["summary_ko"] = "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요."
             item["interest_score"] = attention_score(item)
 
     all_items = [item for items in games.values() for item in items]
