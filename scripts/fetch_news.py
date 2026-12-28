@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 
 HEADERS = {"User-Agent": "GG-News-Bot/1.0"}
 SOURCES = {
- "배틀그라운드": {"kind":"html","url":"https://press.krafton.com/en-US","domain":"press.krafton.com","label":"KRAFTON 공식 보도자료(PUBG 관련) "},
+ "배틀그라운드": {"kind":"html","url":"https://press.krafton.com/PUBG/Focus/press-releases","domain":"press.krafton.com","label":"KRAFTON PUBG 공식 보도자료"},
  "발로란트": {"kind":"html","url":"https://playvalorant.com/ko-kr/news/","domain":"playvalorant.com","label":"VALORANT 공식 새 소식"},
  "마인크래프트": {"kind":"rss","url":"https://www.minecraft.net/en-us/feeds/community-content/rss","domain":"minecraft.net","label":"Minecraft 공식 RSS"},
  "로블록스": {"kind":"html","url":"https://about.roblox.com/ko/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
