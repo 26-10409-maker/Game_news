@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:06:01.690671+00:00",
+  "generated_at": "2026-12-28T02:07:02.904205+00:00",
   "refresh_minutes": 30,
   "games": {
     "배틀그라운드": [
@@ -182,7 +182,16 @@
         "category": "업데이트"
       }
     ],
-    "마인크래프트": [],
+    "마인크래프트": [
+      {
+        "game": "마인크래프트",
+        "title": "Join the Snowball Showdown",
+        "summary": "",
+        "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
+        "published": "Mon, 21 Dec 2026 17:00:00 Z",
+        "category": "소식"
+      }
+    ],
     "로블록스": [
       {
         "game": "로블록스",
@@ -406,9 +415,8 @@
     "마인크래프트": {
       "name": "Minecraft 공식 RSS",
       "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
-      "status": "error",
-      "message": "The read operation timed out",
-      "count": 0
+      "status": "ok",
+      "count": 1
     },
     "로블록스": {
       "name": "Roblox 공식 뉴스룸",
