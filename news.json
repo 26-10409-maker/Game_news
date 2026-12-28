@@ -1,46 +1,166 @@
 {
-  "generated_at": "2026-12-28T02:05:18.855225+00:00",
+  "generated_at": "2026-12-28T02:06:01.690671+00:00",
   "refresh_minutes": 30,
   "games": {
     "배틀그라운드": [
       {
         "game": "배틀그라운드",
-        "title": "PUBG Studios",
-        "summary": "",
-        "url": "https://press.krafton.com/PUBG/Focus/press-releases",
-        "published": "",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
+        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754117",
+        "published": "2026-12-23T07:00:14+00:00",
         "category": "공지"
       },
       {
         "game": "배틀그라운드",
-        "title": "PUBG Esports",
-        "summary": "",
-        "url": "https://press.krafton.com/Esports",
-        "published": "",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
+        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
+        "published": "2026-12-16T07:00:10+00:00",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "2027 PUBG Esports: New Competition, New Stories",
+        "summary": "Hello, PUBG Esports fans!2026 was the first year of PUBG Esports' switch from FPP to TPP. In the new competitive environment, players showed off a wide range of strategies and plays, and PUBG Esports saw the potential for the game and esports to grow together.2027 is the year we push that potential even further. Here's",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125385",
+        "published": "2026-12-13T08:08:14+00:00",
         "category": "e스포츠"
       },
       {
         "game": "배틀그라운드",
-        "title": "PUBG: BATTLEGROUNDS",
-        "summary": "",
-        "url": "https://press.krafton.com/PUBG",
-        "published": "",
+        "title": "PGC 2026 Grand Finals Day 3 is LIVE!!",
+        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123532",
+        "published": "2026-12-12T16:00:23+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PGC 2026 Grand Finals Day 2 is LIVE!!",
+        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
+        "published": "2026-12-11T15:09:24+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
+        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
+        "published": "2026-12-09T07:00:42+00:00",
         "category": "공지"
       },
       {
         "game": "배틀그라운드",
-        "title": "PUBG: Black Budget",
-        "summary": "",
-        "url": "https://press.krafton.com/PUBG-Black-Budget",
-        "published": "",
+        "title": "PGC 2026: Grand Finals Participants Revealed!",
+        "summary": "Hello, PUBG Esports fans.After an intense Qualifying Stage and Survival Stage, the 16 teams competing in the PGC 2026 Grand Finals have been confirmed.PGC 2026 Grand Finals TeamsFour Angry Men (4AM)Divine (DN)Geekay Esports (GK)FULL SENSE (FS)Godlike (GodL)Twisted Minds (TWIS)Sharper Esports (SP)JD Gaming (JDG)Virtus.p",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588005",
+        "published": "2026-12-07T16:02:42+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PGC 2026: Survival Stage Day 5 is LIVE!",
+        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+        "published": "2026-12-06T10:09:16+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PGC 2026: Survival Stage Day 4 is LIVE!",
+        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+        "published": "2026-12-05T08:00:17+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PGC 2026: Survival Stage Day 3 is LIVE!",
+        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+        "published": "2026-12-03T20:58:47+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PGC 2026: Survival Stage Day 2 is LIVE!",
+        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+        "published": "2026-12-02T21:59:08+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "Настоящий аирдроп в Стамбуле, бесплатные скины и 1000 G-COIN - анонсирована кампания PUBG UNITED 2026",
+        "summary": "Организаторы PUBG UNITED 2026 представили специальную кампанию для зрителей киберспортивного турнира по PUBG: Battlegrounds. В её рамках поклонники смогут получить внутриигровые награды, включая эксклюзивные скины и 1000 G-COIN, а количество зрителей трансляций будет влиять на спуск настоящего контейнера с припасами, у",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567567730",
+        "published": "2026-12-02T09:17:39+00:00",
         "category": "공지"
       },
       {
         "game": "배틀그라운드",
-        "title": "PUBG: BLINDSPOT",
-        "summary": "",
-        "url": "https://press.krafton.com/PUBG-BLINDSPOT",
-        "published": "",
+        "title": "PGC 2026: Survival Stage Day 1 is LIVE!",
+        "summary": "Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!As the world's top teams prepare to compete for the title at PUBG Global Championship 2026 (PGC 2026), PUBG Fantasy, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.Check out what's new f",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567499",
+        "published": "2026-12-02T08:35:16+00:00",
+        "category": "e스포츠"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
+        "summary": "{STEAM_CLAN_IMAGE}/27971017/6665b8db8893f3f61b8adffd82c7fa3705dd09be.png Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
+        "published": "2026-12-02T07:00:22+00:00",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "Special Drops - December 2026",
+        "summary": "Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566955",
+        "published": "2026-12-02T05:00:16+00:00",
+        "category": "이벤트"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "Community Custom Games return on Saturday!",
+        "summary": "The next edition of PUBG Saturday Custom Games is happening this Saturday, December 5th at 20:00 CET, bringing the community together once again for custom matches, creator co-streams, and G-Coin giveaways.Tune in live on Twitch: Join the games, squad up with the community, and follow the broadcast for your chance to w",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004513",
+        "published": "2026-12-01T18:00:39+00:00",
+        "category": "공지"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "Map Service Report - Update 44.2",
+        "summary": "{STEAM_CLAN_IMAGE}/27971017/c6c8adc4d5670ed2aab016cc334af385eb01a5f7.png Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+        "published": "2026-12-01T06:00:03+00:00",
+        "category": "업데이트"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "December Store Update 2026",
+        "summary": "Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002005",
+        "published": "2026-12-01T06:00:02+00:00",
+        "category": "업데이트"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "Patch Notes - Update 44.2",
+        "summary": "Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002003",
+        "published": "2026-12-01T06:00:01+00:00",
+        "category": "업데이트"
+      },
+      {
+        "game": "배틀그라운드",
+        "title": "THE SQUAD feat. IVE",
+        "summary": "Read the full announcement here!",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001868",
+        "published": "2026-12-01T05:00:57+00:00",
         "category": "공지"
       }
     ],
@@ -62,16 +182,7 @@
         "category": "업데이트"
       }
     ],
-    "마인크래프트": [
-      {
-        "game": "마인크래프트",
-        "title": "Join the Snowball Showdown",
-        "summary": "",
-        "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
-        "published": "Mon, 21 Dec 2026 17:00:00 Z",
-        "category": "소식"
-      }
-    ],
+    "마인크래프트": [],
     "로블록스": [
       {
         "game": "로블록스",
@@ -281,10 +392,10 @@
   },
   "sources": {
     "배틀그라운드": {
-      "name": "KRAFTON PUBG 공식 보도자료",
-      "url": "https://press.krafton.com/PUBG/Focus/press-releases",
+      "name": "Steam 공식 게임 뉴스 API(PUBG 개발사 공지)",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=578080&count=20&maxlength=500&format=json",
       "status": "ok",
-      "count": 5
+      "count": 20
     },
     "발로란트": {
       "name": "VALORANT 공식 새 소식",
@@ -295,8 +406,9 @@
     "마인크래프트": {
       "name": "Minecraft 공식 RSS",
       "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "message": "The read operation timed out",
+      "count": 0
     },
     "로블록스": {
       "name": "Roblox 공식 뉴스룸",
