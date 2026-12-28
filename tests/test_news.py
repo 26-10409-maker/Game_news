@@ -16,6 +16,17 @@ class NewsCollectorTests(unittest.TestCase):
     def test_pubg_competition_is_esports(self):
         self.assertEqual(news.category("배틀그라운드", "2027 PUBG Esports Championship"), "e스포츠")
 
+    def test_pubg_uses_official_news_page_not_empty_steam_feed(self):
+        source = news.SOURCES["배틀그라운드"]
+        self.assertEqual(source["kind"], "html")
+        self.assertEqual(source["domain"], "pubg.com")
+        self.assertIn("pubg.com/en/news", source["url"])
+
+    def test_pubg_article_card_parser_reads_image_alt_and_article_link(self):
+        parser = news.Links()
+        parser.feed('<a href="/en/news/12345"><img alt="PUBG Patch Notes thumbnail"></a>')
+        self.assertEqual(parser.items, [("/en/news/12345", "PUBG Patch Notes thumbnail")])
+
     def test_game_specific_steam_sources_exist(self):
         for game in ("에이펙스 레전드", "카운터 스트라이크 2", "테라리아", "도타 2", "엘든 링", "발더스 게이트 3"):
             self.assertEqual(news.SOURCES[game]["kind"], "steam")
