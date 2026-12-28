@@ -13,7 +13,7 @@ SOURCES = {
  "발로란트": {"kind":"html","url":"https://playvalorant.com/ko-kr/news/","domain":"playvalorant.com","label":"VALORANT 공식 새 소식"},
  "마인크래프트": {"kind":"rss","url":"https://www.minecraft.net/en-us/feeds/community-content/rss","domain":"minecraft.net","label":"Minecraft 공식 RSS"},
  "로블록스": {"kind":"html","url":"https://about.roblox.com/ko/newsroom","domain":"about.roblox.com","label":"Roblox 공식 뉴스룸"},
- "오버워치 2": {"kind":"rss","url":"https://news.blizzard.com/en-us/feed/overwatch","domain":"news.blizzard.com","label":"Overwatch 공식 뉴스 피드"},
+ "오버워치 2": {"kind":"html","url":"https://overwatch.blizzard.com/en-us/news/","domain":"overwatch.blizzard.com","label":"Overwatch 공식 뉴스"},
  "리그 오브 레전드": {"kind":"html","url":"https://www.leagueoflegends.com/ko-kr/news/","domain":"leagueoflegends.com","label":"리그 오브 레전드 공식 뉴스"},
 }
 def fetch(url):
@@ -82,7 +82,7 @@ def collect(game,s):
  p=Links(); p.feed(fetch(s["url"]).decode("utf-8",errors="replace")); rows=[]
  for href,title in p.items:
   path=urlparse(urljoin(s["url"],href)).path.lower()
-  if game in ("배틀그라운드","발로란트") and "/news/" not in path: continue
+  if game in ("배틀그라운드","발로란트","오버워치 2") and "/news/" not in path: continue
   if game=="로블록스" and not any(x in path for x in ("/newsroom/","/news/")): continue
   if game=="리그 오브 레전드" and "/news/" not in path: continue
   rows.append((href,title,"",""))
