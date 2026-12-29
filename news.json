@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:42:12.555366+00:00",
+  "generated_at": "2026-12-29T18:45:35.251001+00:00",
   "refresh_minutes": 30,
   "language": "ko",
   "ranking_note": "실제 조회수 순위가 아니라 최신성, 업데이트·이벤트·대회 등 제목 신호를 기준으로 계산한 주목도입니다.",
@@ -18,7 +18,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 5.65
+        "interest_score": 5.63
       },
       {
         "game": "에이펙스 레전드",
@@ -31,7 +31,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
         "published": "2026-12-17T12:56:19+00:00",
         "category": "공지",
-        "interest_score": 3.73
+        "interest_score": 3.72
       },
       {
         "game": "에이펙스 레전드",
@@ -44,7 +44,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
         "published": "2026-12-16T18:08:31+00:00",
         "category": "업데이트",
-        "interest_score": 9.46
+        "interest_score": 9.44
       },
       {
         "game": "에이펙스 레전드",
@@ -57,7 +57,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
         "published": "2026-12-16T05:50:51+00:00",
         "category": "공지",
-        "interest_score": 3.28
+        "interest_score": 3.26
       },
       {
         "game": "에이펙스 레전드",
@@ -70,7 +70,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
         "published": "2026-12-16T04:42:46+00:00",
         "category": "업데이트",
-        "interest_score": 9.26
+        "interest_score": 9.25
       },
       {
         "game": "에이펙스 레전드",
@@ -83,7 +83,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
         "published": "2026-12-14T19:24:05+00:00",
         "category": "업데이트",
-        "interest_score": 8.77
+        "interest_score": 8.76
       },
       {
         "game": "에이펙스 레전드",
@@ -96,7 +96,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
         "published": "2026-12-14T17:58:22+00:00",
         "category": "업데이트",
-        "interest_score": 8.75
+        "interest_score": 8.74
       },
       {
         "game": "에이펙스 레전드",
@@ -401,7 +401,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
         "published": "2026-12-16T23:09:53+00:00",
         "category": "업데이트",
-        "interest_score": 9.53
+        "interest_score": 9.51
       },
       {
         "game": "카운터 스트라이크 2",
@@ -414,7 +414,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
         "published": "2026-12-16T23:09:34+00:00",
         "category": "공지",
-        "interest_score": 3.53
+        "interest_score": 3.51
       },
       {
         "game": "카운터 스트라이크 2",
@@ -427,7 +427,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
         "published": "2026-12-12T19:02:20+00:00",
         "category": "e스포츠",
-        "interest_score": 7.07
+        "interest_score": 7.05
       },
       {
         "game": "카운터 스트라이크 2",
@@ -598,7 +598,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "published": "2026-12-18T17:00:36+00:00",
         "category": "공지",
-        "interest_score": 4.14
+        "interest_score": 4.12
       },
       {
         "game": "콜 오브 듀티",
@@ -611,7 +611,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
         "published": "2026-12-17T22:43:53+00:00",
         "category": "공지",
-        "interest_score": 3.87
+        "interest_score": 3.86
       },
       {
         "game": "콜 오브 듀티",
@@ -795,7 +795,7 @@
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "2026-12-21T17:00:00+00:00",
         "category": "소식",
-        "interest_score": 4.19
+        "interest_score": 4.17
       }
     ],
     "로블록스": [
@@ -929,7 +929,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137134832",
         "published": "2026-12-15T17:30:00+00:00",
         "category": "업데이트",
-        "interest_score": 9.1
+        "interest_score": 9.08
       },
       {
         "game": "테라리아",
@@ -1575,7 +1575,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
         "published": "2026-12-29T12:12:48+00:00",
         "category": "게임 소식",
-        "interest_score": 6.92
+        "interest_score": 6.9
       },
       {
         "game": "엘든 링",
@@ -1588,7 +1588,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.87
+        "interest_score": 6.86
       },
       {
         "game": "엘든 링",
@@ -1601,7 +1601,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.52
+        "interest_score": 4.5
       },
       {
         "game": "엘든 링",
@@ -1614,7 +1614,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.5
+        "interest_score": 4.49
       },
       {
         "game": "엘든 링",
@@ -1627,7 +1627,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.42
+        "interest_score": 4.41
       },
       {
         "game": "엘든 링",
@@ -1640,7 +1640,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131190",
         "published": "2026-12-14T22:21:33+00:00",
         "category": "게임 소식",
-        "interest_score": 1.82
+        "interest_score": 1.8
       },
       {
         "game": "엘든 링",
@@ -1653,7 +1653,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
         "published": "2026-12-13T19:26:18+00:00",
         "category": "게임 소식",
-        "interest_score": 1.43
+        "interest_score": 1.41
       },
       {
         "game": "엘든 링",
@@ -1774,7 +1774,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.6
+        "interest_score": 5.59
       },
       {
         "game": "포르자 호라이즌",
@@ -1787,7 +1787,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.22
+        "interest_score": 11.2
       },
       {
         "game": "포르자 호라이즌",
@@ -1800,7 +1800,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748283",
         "published": "2026-12-21T16:00:18+00:00",
         "category": "게임 소식",
-        "interest_score": 4.18
+        "interest_score": 4.16
       },
       {
         "game": "포르자 호라이즌",
@@ -1813,7 +1813,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738446",
         "published": "2026-12-18T18:00:08+00:00",
         "category": "게임 소식",
-        "interest_score": 3.15
+        "interest_score": 3.14
       },
       {
         "game": "포르자 호라이즌",
@@ -1826,7 +1826,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730145",
         "published": "2026-12-17T15:30:22+00:00",
         "category": "게임 소식",
-        "interest_score": 2.77
+        "interest_score": 2.75
       },
       {
         "game": "포르자 호라이즌",
@@ -1964,6 +1964,19 @@
     "발더스 게이트 3": [
       {
         "game": "발더스 게이트 3",
+        "title": "Baldur's Gate 3 возглавила зимнюю распродажу Steam по выручке - $3,6 млн за неделю",
+        "title_ko": "Baldur's Gate 3는 수익 측면에서 Steam의 Winter Sale을 제치고 일주일에 360만 달러를 기록했습니다.",
+        "summary": "По данным Alinea Analytics, Baldur’s Gate 3 стала самой продаваемой игрой зимней распродажи Steam по объёму выручки. С 22 по 28 декабря было продано 116 тыс. копий, что принесло $3,6 млн. Следом идёт Elden Ring с доходом $2,8 млн — обе игры являются победителями номинации «Игра года» (2023 и 2022 соответственно). Скидки стали определяющим фактором праздничного дохода Steam от премиальных игр. 18 декабря обе игры продавались со скидкой 35% — с $59,99 до $38,99. Спустя годы после релиза средний онлайн Baldur’s Gate 3 по-прежнему составляет 50–70 тыс. игроков, а пик на запуске достигал 875 тыс. Среди новых игр в распродаже выделялись Defilade и Phantom Blade Zero — единственная AAA-новинка в списке. Обе продавались со скидкой 25%: цена снизилась с $59,99 до $38,99, что выглядит выгодно с учётом объёма контента. Бесплатные игры Steam также показали взрывной рост в праздничный и зимний сезон,",
+        "summary_ko": "Alinea Analytics에 따르면 Baldur's Gate 3는 수익 측면에서 Steam Winter Sale의 베스트셀러 게임이 되었습니다. 12월 22일부터 28일까지 116,000장이 판매되어 360만 달러의 수익을 올렸습니다. 다음은 280만 달러의 수익을 올린 Elden Ring입니다. 두 게임 모두 올해의 게임 부문(각각 2023년과 2022년)을 수상했습니다. 할인은 프리미엄 게임에서 Steam의 연휴 수익을 결정하는 요소가 되었습니다. 12월 18일, 두 게임 모두 35% 할인된 가격인 $59.99에서 $38.99로 판매되었습니다. 출시된 지 몇 년이 지났지만 Baldur's Gate 3의 온라인 플레이어 수는 여전히 평균 50~70,000명에 달하며 출시 시점에는 최고 875,000명에 달합니다. 판매 중인 신규 게임 중에서는 Defilade와 Phantom Blade Zero가 눈에 띄었으며 목록에 있는 유일한 AAA 신규 항목이었습니다. 둘 다 25% 할인된 가격으로 판매 중이었고, 가격이 59.99달러에서 38.99달러로 인하되었는데, 이는 콘텐츠의 양을 고려하면 좋은 거래인 것 같습니다. 무료 스팀(Free-to-Play) 게임도 연휴와 겨울 시즌에 폭발적인 성장을 보였습니다.",
+        "translated": true,
+        "translation_status": "ok",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463775487",
+        "published": "2026-12-29T17:53:25+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.99
+      },
+      {
+        "game": "발더스 게이트 3",
         "title": "Актриса, исполнившая роль Карлах в Baldur's Gate 3, считает, что игра дала толчок сюжетным проектам",
         "title_ko": "Baldur's Gate 3에서 Karlach를 연기한 여배우는 이 게임이 스토리 프로젝트에 자극을 주었다고 믿습니다.",
         "summary": "Саманта Беарт, исполнившая роль Карлах в Baldur's Gate 3, в подкасте G+RLS для GamesRadar+ обсудила влияние игры на индустрию. По её словам, теперь почти в каждой игре появляется романтическая линия. Актриса отметила, что проекты с интересным, глубоким и проработанным сюжетом могут показывать результаты лучше тех, где этого нет, поскольку люди играют в такие игры по разным причинам. Она добавила, что иногда разработчики добавляют режим, сосредоточенный на основной истории, чтобы упростить прохождение тем, кто хочет просто следить за сюжетом. Помимо Baldur's Gate 3, подобная опция есть, например, в Death Stranding 2. Беарт также указала, что ролевые игры уже переживали яркие периоды — на пике популярности Final Fantasy, а также с выходом Oblivion, Skyrim и Fallout от Bethesda, — но успех Baldur's Gate 3 ощущается иначе: мир игры глубокий и нюансированный, а сама она опирается на множество",
@@ -1973,7 +1986,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774731",
         "published": "2026-12-29T13:32:49+00:00",
         "category": "게임 소식",
-        "interest_score": 6.94
+        "interest_score": 6.92
       },
       {
         "game": "발더스 게이트 3",
@@ -1986,7 +1999,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.87
+        "interest_score": 6.86
       },
       {
         "game": "발더스 게이트 3",
@@ -1999,7 +2012,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.58
+        "interest_score": 6.56
       },
       {
         "game": "발더스 게이트 3",
@@ -2012,7 +2025,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.54
+        "interest_score": 6.52
       },
       {
         "game": "발더스 게이트 3",
@@ -2025,7 +2038,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.42
+        "interest_score": 4.41
       },
       {
         "game": "발더스 게이트 3",
@@ -2038,7 +2051,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732958",
         "published": "2026-12-17T18:53:16+00:00",
         "category": "게임 소식",
-        "interest_score": 2.82
+        "interest_score": 2.8
       },
       {
         "game": "발더스 게이트 3",
@@ -2143,19 +2156,6 @@
         "published": "2026-11-22T03:03:45+00:00",
         "category": "게임 소식",
         "interest_score": 1
-      },
-      {
-        "game": "발더스 게이트 3",
-        "title": "Baldur's Gate 3 получила масштабное обновление нейроозвучки - был переработан весь игровой текст",
-        "title_ko": "Baldur's Gate 3는 대규모 신경 음성 업데이트를 받았습니다. 모든 게임 텍스트가 재작업되었습니다.",
-        "summary": "Для Baldur’s Gate 3 вышла версия 2.1.0 неофициального русского дубляжа от NeuroDubStudio. Несмотря на относительно небольшой номер обновления, авторы называют его одним из самых масштабных этапов работы над проектом. Команда учла отзывы игроков, исправила проблемы с голосами и произношением, заново адаптировала весь текст игры и расширила совместимость с модификациями. Одним из главных направлений стала стабильность озвучки. Разработчики исправили скачки тембра, из-за которых один и тот же персонаж мог неожиданно менять мужской голос на женский. Также улучшили перенос особенностей оригинального исполнения и постарались вернуть эмоциональную подачу репликам. Исключение составляют ситуации, в которых изменение голоса предусмотрено самим оригиналом: например, крики, шёпот и намеренные искажения. Серьёзно переработали и синхронизацию. Теперь при расчёте продолжительности фраз учитываются пау",
-        "summary_ko": "NeuroDubStudio의 비공식 러시아어 더빙 버전 2.1.0이 Baldur's Gate 3용으로 출시되었습니다. 업데이트 횟수가 상대적으로 적음에도 불구하고 저자는 이를 프로젝트 작업의 가장 큰 단계 중 하나라고 부릅니다. 팀은 플레이어 피드백을 고려하고 음성 및 발음 문제를 수정했으며 게임의 전체 텍스트를 다시 적용하고 수정 사항에 대한 호환성을 확장했습니다. 주요 영역 중 하나는 성우의 안정성이었습니다. 개발자는 동일한 캐릭터가 갑자기 남성 목소리에서 여성 목소리로 바뀔 수 있는 음색 점프를 수정했습니다. 또한 원작의 특징을 그대로 전달하는 방식을 개선하고 대사에 감정 전달을 되돌리려고 노력했습니다. 비명, 속삭임, 의도적인 왜곡과 같이 원본 자체에서 음성 변경이 제공되는 상황은 예외입니다. 동기화도 심각하게 재작업되었습니다. 이제 문구의 지속 시간을 계산할 때 Pows가 고려됩니다.",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110423475",
-        "published": "2026-11-18T09:16:02+00:00",
-        "category": "게임 소식",
-        "interest_score": 1
       }
     ],
     "Among Us": [
@@ -2170,7 +2170,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.65
+        "interest_score": 6.64
       },
       {
         "game": "Among Us",
@@ -2602,9 +2602,8 @@
     "마인크래프트": {
       "name": "마인크래프트 공식 RSS",
       "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
-      "status": "stale",
-      "count": 1,
-      "message": "최신 수집에 실패해 이전 자료를 표시합니다. The read operation timed out"
+      "status": "ok",
+      "count": 1
     },
     "로블록스": {
       "name": "로블록스 공식 뉴스룸",
@@ -2713,6 +2712,19 @@
     "major": [
       {
         "game": "발더스 게이트 3",
+        "title": "Baldur's Gate 3 возглавила зимнюю распродажу Steam по выручке - $3,6 млн за неделю",
+        "title_ko": "Baldur's Gate 3는 수익 측면에서 Steam의 Winter Sale을 제치고 일주일에 360만 달러를 기록했습니다.",
+        "summary": "По данным Alinea Analytics, Baldur’s Gate 3 стала самой продаваемой игрой зимней распродажи Steam по объёму выручки. С 22 по 28 декабря было продано 116 тыс. копий, что принесло $3,6 млн. Следом идёт Elden Ring с доходом $2,8 млн — обе игры являются победителями номинации «Игра года» (2023 и 2022 соответственно). Скидки стали определяющим фактором праздничного дохода Steam от премиальных игр. 18 декабря обе игры продавались со скидкой 35% — с $59,99 до $38,99. Спустя годы после релиза средний онлайн Baldur’s Gate 3 по-прежнему составляет 50–70 тыс. игроков, а пик на запуске достигал 875 тыс. Среди новых игр в распродаже выделялись Defilade и Phantom Blade Zero — единственная AAA-новинка в списке. Обе продавались со скидкой 25%: цена снизилась с $59,99 до $38,99, что выглядит выгодно с учётом объёма контента. Бесплатные игры Steam также показали взрывной рост в праздничный и зимний сезон,",
+        "summary_ko": "Alinea Analytics에 따르면 Baldur's Gate 3는 수익 측면에서 Steam Winter Sale의 베스트셀러 게임이 되었습니다. 12월 22일부터 28일까지 116,000장이 판매되어 360만 달러의 수익을 올렸습니다. 다음은 280만 달러의 수익을 올린 Elden Ring입니다. 두 게임 모두 올해의 게임 부문(각각 2023년과 2022년)을 수상했습니다. 할인은 프리미엄 게임에서 Steam의 연휴 수익을 결정하는 요소가 되었습니다. 12월 18일, 두 게임 모두 35% 할인된 가격인 $59.99에서 $38.99로 판매되었습니다. 출시된 지 몇 년이 지났지만 Baldur's Gate 3의 온라인 플레이어 수는 여전히 평균 50~70,000명에 달하며 출시 시점에는 최고 875,000명에 달합니다. 판매 중인 신규 게임 중에서는 Defilade와 Phantom Blade Zero가 눈에 띄었으며 목록에 있는 유일한 AAA 신규 항목이었습니다. 둘 다 25% 할인된 가격으로 판매 중이었고, 가격이 59.99달러에서 38.99달러로 인하되었는데, 이는 콘텐츠의 양을 고려하면 좋은 거래인 것 같습니다. 무료 스팀(Free-to-Play) 게임도 연휴와 겨울 시즌에 폭발적인 성장을 보였습니다.",
+        "translated": true,
+        "translation_status": "ok",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463775487",
+        "published": "2026-12-29T17:53:25+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.99
+      },
+      {
+        "game": "발더스 게이트 3",
         "title": "Актриса, исполнившая роль Карлах в Baldur's Gate 3, считает, что игра дала толчок сюжетным проектам",
         "title_ko": "Baldur's Gate 3에서 Karlach를 연기한 여배우는 이 게임이 스토리 프로젝트에 자극을 주었다고 믿습니다.",
         "summary": "Саманта Беарт, исполнившая роль Карлах в Baldur's Gate 3, в подкасте G+RLS для GamesRadar+ обсудила влияние игры на индустрию. По её словам, теперь почти в каждой игре появляется романтическая линия. Актриса отметила, что проекты с интересным, глубоким и проработанным сюжетом могут показывать результаты лучше тех, где этого нет, поскольку люди играют в такие игры по разным причинам. Она добавила, что иногда разработчики добавляют режим, сосредоточенный на основной истории, чтобы упростить прохождение тем, кто хочет просто следить за сюжетом. Помимо Baldur's Gate 3, подобная опция есть, например, в Death Stranding 2. Беарт также указала, что ролевые игры уже переживали яркие периоды — на пике популярности Final Fantasy, а также с выходом Oblivion, Skyrim и Fallout от Bethesda, — но успех Baldur's Gate 3 ощущается иначе: мир игры глубокий и нюансированный, а сама она опирается на множество",
@@ -2722,7 +2734,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774731",
         "published": "2026-12-29T13:32:49+00:00",
         "category": "게임 소식",
-        "interest_score": 6.94
+        "interest_score": 6.92
       },
       {
         "game": "엘든 링",
@@ -2735,7 +2747,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
         "published": "2026-12-29T12:12:48+00:00",
         "category": "게임 소식",
-        "interest_score": 6.92
+        "interest_score": 6.9
       },
       {
         "game": "엘든 링",
@@ -2748,7 +2760,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.87
+        "interest_score": 6.86
       },
       {
         "game": "발더스 게이트 3",
@@ -2761,7 +2773,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.87
+        "interest_score": 6.86
       },
       {
         "game": "Among Us",
@@ -2774,7 +2786,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.65
+        "interest_score": 6.64
       },
       {
         "game": "발더스 게이트 3",
@@ -2787,7 +2799,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.58
+        "interest_score": 6.56
       },
       {
         "game": "발더스 게이트 3",
@@ -2800,20 +2812,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.54
-      },
-      {
-        "game": "포르자 호라이즌",
-        "title": "Reward Car Build - December 25",
-        "title_ko": "보상 자동차 빌드 - 12월 25일",
-        "summary": "Get the 2014 Cadillac CTS-V Wagon a power boost with this road build by LetzeLU! Take it for a final lap around the Winter Wonderland Stadium using Share Code 374 404 839.",
-        "summary_ko": "LetzeLU의 도로 빌드로 2014 Cadillac CTS-V Wagon의 파워 부스트를 받으세요! 공유 코드 374 404 839를 사용하여 Winter Wonderland 경기장 주변의 마지막 랩을 즐겨보세요.",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
-        "published": "2026-12-25T18:00:59+00:00",
-        "category": "게임 소식",
-        "interest_score": 5.6
+        "interest_score": 6.52
       }
     ],
     "popular": [
@@ -2828,7 +2827,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.22
+        "interest_score": 11.2
       },
       {
         "game": "콜 오브 듀티",
