@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:13:55.362441+00:00",
+  "generated_at": "2026-12-29T13:35:51.188484+00:00",
   "refresh_minutes": 30,
   "language": "ko",
   "ranking_note": "실제 조회수 순위가 아니라 최신성, 업데이트·이벤트·대회 등 제목 신호를 기준으로 계산한 주목도입니다.",
@@ -18,7 +18,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 5.73
+        "interest_score": 5.71
       },
       {
         "game": "에이펙스 레전드",
@@ -31,7 +31,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
         "published": "2026-12-17T12:56:19+00:00",
         "category": "공지",
-        "interest_score": 3.81
+        "interest_score": 3.79
       },
       {
         "game": "에이펙스 레전드",
@@ -44,7 +44,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
         "published": "2026-12-16T18:08:31+00:00",
         "category": "업데이트",
-        "interest_score": 9.54
+        "interest_score": 9.52
       },
       {
         "game": "에이펙스 레전드",
@@ -57,7 +57,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
         "published": "2026-12-16T05:50:51+00:00",
         "category": "공지",
-        "interest_score": 3.36
+        "interest_score": 3.34
       },
       {
         "game": "에이펙스 레전드",
@@ -70,7 +70,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
         "published": "2026-12-16T04:42:46+00:00",
         "category": "업데이트",
-        "interest_score": 9.34
+        "interest_score": 9.32
       },
       {
         "game": "에이펙스 레전드",
@@ -83,7 +83,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
         "published": "2026-12-14T19:24:05+00:00",
         "category": "업데이트",
-        "interest_score": 8.85
+        "interest_score": 8.83
       },
       {
         "game": "에이펙스 레전드",
@@ -96,7 +96,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
         "published": "2026-12-14T17:58:22+00:00",
         "category": "업데이트",
-        "interest_score": 8.83
+        "interest_score": 8.81
       },
       {
         "game": "에이펙스 레전드",
@@ -401,7 +401,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
         "published": "2026-12-16T23:09:53+00:00",
         "category": "업데이트",
-        "interest_score": 9.61
+        "interest_score": 9.59
       },
       {
         "game": "카운터 스트라이크 2",
@@ -414,7 +414,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
         "published": "2026-12-16T23:09:34+00:00",
         "category": "공지",
-        "interest_score": 3.61
+        "interest_score": 3.59
       },
       {
         "game": "카운터 스트라이크 2",
@@ -427,7 +427,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
         "published": "2026-12-12T19:02:20+00:00",
         "category": "e스포츠",
-        "interest_score": 7.15
+        "interest_score": 7.13
       },
       {
         "game": "카운터 스트라이크 2",
@@ -440,7 +440,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123072",
         "published": "2026-12-12T12:02:49+00:00",
         "category": "공지",
-        "interest_score": 2.05
+        "interest_score": 2.03
       },
       {
         "game": "카운터 스트라이크 2",
@@ -598,7 +598,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "published": "2026-12-18T17:00:36+00:00",
         "category": "공지",
-        "interest_score": 4.22
+        "interest_score": 4.2
       },
       {
         "game": "콜 오브 듀티",
@@ -611,7 +611,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
         "published": "2026-12-17T22:43:53+00:00",
         "category": "공지",
-        "interest_score": 3.95
+        "interest_score": 3.93
       },
       {
         "game": "콜 오브 듀티",
@@ -795,7 +795,7 @@
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "2026-12-21T17:00:00+00:00",
         "category": "소식",
-        "interest_score": 4.27
+        "interest_score": 4.25
       }
     ],
     "로블록스": [
@@ -929,7 +929,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137134832",
         "published": "2026-12-15T17:30:00+00:00",
         "category": "업데이트",
-        "interest_score": 9.18
+        "interest_score": 9.16
       },
       {
         "game": "테라리아",
@@ -1566,6 +1566,19 @@
     "엘든 링": [
       {
         "game": "엘든 링",
+        "title": "Фильм Elden Ring будет напоминать работы Дэвида Линча, считает исполнительница одной из ролей",
+        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "summary": "Кэйли Спейни, исполняющая одну из ролей в предстоящей экранизации Elden Ring, поделилась впечатлениями от игры и рассказала о необычной подготовке актёрского состава к съёмкам. По её словам, режиссёр Алекс Гарленд устраивал встречи у себя дома, приглашал коллег, готовил запечённую курицу и вместе с ними проходил игру FromSoftware. Спейни призналась, что до начала работы над фильмом практически ничего не знала об Elden Ring, но быстро поняла, насколько это значимый проект для игровой аудитории. Сама актриса считает игру невероятно красивой, хотя и очень сложной, поэтому предпочитает Mario Kart. Мир Elden Ring она сравнила с картинами нидерландского художника Иеронима Босха, в которых сюрреалистичные и мрачные образы сочетаются с необычной красотой. Будущую экранизацию Спейни назвала «линчевской», намекая на странную и сюрреалистичную атмосферу работ Дэвида Линча. По её мнению, в руках Гар",
+        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "translated": false,
+        "translation_status": "original",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
+        "published": "2026-12-29T12:12:48+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.98
+      },
+      {
+        "game": "엘든 링",
         "title": "Elden Ring возглавила чарты Steam благодаря скидке",
         "title_ko": "Elden Ring, 할인",
         "summary": "Игра Elden Ring вернула себе первое место в еженедельном чарте самых продаваемых игр Steam (без учёта дохода от бесплатных проектов) за 52-ю неделю 2026 года, завершившуюся 22 декабря 2026 года. Новинка Defilade дебютировала на второй строчке. Благодаря скидкам в рамках зимней распродажи Steam, ряд игр совершил рывок вверх, вернувшись в десятку лидеров. Среди них: Baldur's Gate 3 (4-е место), Call of Duty: Modern Warfare 4 (6-е место), Cyberpunk 2077 (7-е место), Helldivers 2 (8-е место) и Red Dead Redemption 2 (9-е место). EA Sports FC 27 поднялась на три позиции и заняла 3-е место, а Steam Deck опустился на две строчки — на 5-е место. Игра Drunken Goddess Reflux переместилась с первой позиции на 10-ю. Список самых продаваемых игр в Steam за неделю (по объёму выручки, без учёта бесплатных игр): Elden Ring Defilade — новинка EA Sports FC 27 Baldur's Gate 3 Steam Deck Call of Duty: Modern",
@@ -1575,7 +1588,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.6
+        "interest_score": 4.58
       },
       {
         "game": "엘든 링",
@@ -1588,7 +1601,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.58
+        "interest_score": 4.56
       },
       {
         "game": "엘든 링",
@@ -1601,7 +1614,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.5
+        "interest_score": 4.48
       },
       {
         "game": "엘든 링",
@@ -1614,7 +1627,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131190",
         "published": "2026-12-14T22:21:33+00:00",
         "category": "게임 소식",
-        "interest_score": 1.9
+        "interest_score": 1.88
       },
       {
         "game": "엘든 링",
@@ -1627,7 +1640,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
         "published": "2026-12-13T19:26:18+00:00",
         "category": "게임 소식",
-        "interest_score": 1.51
+        "interest_score": 1.49
       },
       {
         "game": "엘든 링",
@@ -1745,19 +1758,6 @@
         "published": "2026-10-30T09:39:00+00:00",
         "category": "게임 소식",
         "interest_score": 1
-      },
-      {
-        "game": "엘든 링",
-        "title": "Спустя 4 года после релиза фанаты Elden Ring неожиданно обнаружили вырезанные диалоги и неизвестных персонажей",
-        "title_ko": "출시 4년 후, Elden Ring 팬들은 예기치 않게 컷된 대화와 알 수 없는 캐릭터",
-        "summary": "Спустя более четырех лет с момента релиза Elden Ring датамайнеры наткнулись на крупный массив закрытых данных FromSoftware. В одном из свежих внутренних обновлений игры разработчики случайно оставили служебные файлы, к которым у исследователей никогда ранее не было доступа. В руки энтузиастов попала техническая таблица под названием «TalkParam», в которой хранятся текстовые субтитры и пометки сценаристов для озвученных диалогов. Находка содержит не только текстовые расшифровки к репликам, ранее известным датамайнерам лишь по обрывкам аудиозаписей, например, для торговца Кале и охотника Юры, но и информацию о совершенно новых персонажах, которых полностью вырезали из финальной версии экшен-RPG. Среди наиболее примечательных находок фанаты выделают следующих героев: Иван, бывший рыцарь Лейнделла (Ivan, former knight of Leyndell) воин, выслеживавший загадочных «демонов крови». Исследователи",
-        "summary_ko": "를 발견했습니다. Elden Ring이 출시된 지 4년이 넘도록 데이터 마이너들은 FromSoftware의 대규모 독점 데이터를 우연히 발견했습니다. 게임의 최신 내부 업데이트 중 하나에서 개발자는 연구원이 이전에 액세스할 수 없었던 서비스 파일을 실수로 남겨 두었습니다. 음성 대화에 대한 텍스트 자막과 각본가의 메모를 저장하는 \"TalkParam\"이라는 기술 스프레드시트가 매니아의 손에 넘어갔습니다. 이 발견에는 상인 Kale과 사냥꾼 Yura와 같은 오디오 녹음 조각에서만 데이터 마이너에게 이전에 알려진 줄의 텍스트 사본뿐만 아니라 액션 RPG의 최종 버전에서 완전히 잘라낸 완전히 새로운 캐릭터에 대한 정보도 포함되어 있습니다. 가장 주목할만한 발견 중 팬들은 다음과 같은 캐릭터를 강조합니다. 신비한 \"혈귀\"를 사냥하는 전사이자 Leyndell의 전 기사 Ivan입니다. 연구원",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1847920302233704",
-        "published": "2026-10-29T06:41:12+00:00",
-        "category": "게임 소식",
-        "interest_score": 1
       }
     ],
     "EA SPORTS FC": [],
@@ -1774,7 +1774,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.68
+        "interest_score": 5.66
       },
       {
         "game": "포르자 호라이즌",
@@ -1787,7 +1787,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.3
+        "interest_score": 11.28
       },
       {
         "game": "포르자 호라이즌",
@@ -1800,7 +1800,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748283",
         "published": "2026-12-21T16:00:18+00:00",
         "category": "게임 소식",
-        "interest_score": 4.26
+        "interest_score": 4.24
       },
       {
         "game": "포르자 호라이즌",
@@ -1813,7 +1813,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738446",
         "published": "2026-12-18T18:00:08+00:00",
         "category": "게임 소식",
-        "interest_score": 3.23
+        "interest_score": 3.21
       },
       {
         "game": "포르자 호라이즌",
@@ -1826,7 +1826,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730145",
         "published": "2026-12-17T15:30:22+00:00",
         "category": "게임 소식",
-        "interest_score": 2.85
+        "interest_score": 2.83
       },
       {
         "game": "포르자 호라이즌",
@@ -1973,7 +1973,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.64
       },
       {
         "game": "발더스 게이트 3",
@@ -1986,7 +1986,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.62
+        "interest_score": 6.6
       },
       {
         "game": "발더스 게이트 3",
@@ -1999,7 +1999,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.5
+        "interest_score": 4.48
       },
       {
         "game": "발더스 게이트 3",
@@ -2012,7 +2012,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732958",
         "published": "2026-12-17T18:53:16+00:00",
         "category": "게임 소식",
-        "interest_score": 2.9
+        "interest_score": 2.88
       },
       {
         "game": "발더스 게이트 3",
@@ -2170,7 +2170,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.73
+        "interest_score": 6.71
       },
       {
         "game": "Among Us",
@@ -2711,6 +2711,19 @@
   "featured": {
     "major": [
       {
+        "game": "엘든 링",
+        "title": "Фильм Elden Ring будет напоминать работы Дэвида Линча, считает исполнительница одной из ролей",
+        "title_ko": "제목 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "summary": "Кэйли Спейни, исполняющая одну из ролей в предстоящей экранизации Elden Ring, поделилась впечатлениями от игры и рассказала о необычной подготовке актёрского состава к съёмкам. По её словам, режиссёр Алекс Гарленд устраивал встречи у себя дома, приглашал коллег, готовил запечённую курицу и вместе с ними проходил игру FromSoftware. Спейни призналась, что до начала работы над фильмом практически ничего не знала об Elden Ring, но быстро поняла, насколько это значимый проект для игровой аудитории. Сама актриса считает игру невероятно красивой, хотя и очень сложной, поэтому предпочитает Mario Kart. Мир Elden Ring она сравнила с картинами нидерландского художника Иеронима Босха, в которых сюрреалистичные и мрачные образы сочетаются с необычной красотой. Будущую экранизацию Спейни назвала «линчевской», намекая на странную и сюрреалистичную атмосферу работ Дэвида Линча. По её мнению, в руках Гар",
+        "summary_ko": "요약 번역을 불러오지 못했습니다. 공식 원문에서 확인해 주세요.",
+        "translated": false,
+        "translation_status": "original",
+        "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
+        "published": "2026-12-29T12:12:48+00:00",
+        "category": "게임 소식",
+        "interest_score": 6.98
+      },
+      {
         "game": "Among Us",
         "title": "Happy Bean Year 2026!",
         "title_ko": "2026년 새해 복 많이 받으세요!",
@@ -2721,7 +2734,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.73
+        "interest_score": 6.71
       },
       {
         "game": "발더스 게이트 3",
@@ -2734,7 +2747,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.64
       },
       {
         "game": "발더스 게이트 3",
@@ -2747,7 +2760,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.62
+        "interest_score": 6.6
       },
       {
         "game": "포르자 호라이즌",
@@ -2760,7 +2773,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.68
+        "interest_score": 5.66
       },
       {
         "game": "포르자 호라이즌",
@@ -2773,7 +2786,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.3
+        "interest_score": 11.28
       },
       {
         "game": "에이펙스 레전드",
@@ -2786,7 +2799,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 5.73
+        "interest_score": 5.71
       },
       {
         "game": "엘든 링",
@@ -2798,19 +2811,6 @@
         "translation_status": "ok",
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
-        "category": "게임 소식",
-        "interest_score": 4.6
-      },
-      {
-        "game": "엘든 링",
-        "title": "Vote for ELDEN RING in the Steam Awards 2026!",
-        "title_ko": "Steam 어워드 2026에서 ELDEN RING에 투표하세요!",
-        "summary": "Thank you, Tarnished, for nominating ELDEN RING for the Steam Awards Hall of Fame.To stand alongside other incredible works from the past 10 years is an honour in itself.We are ever grateful for your passion and dedication to the Lands Between. Voting is open until January 2, so please vote for your favourite title!",
-        "summary_ko": "ELDEN RING을 Steam 어워드 명예의 전당에 후보로 지명해 주신 Tarnished님께 감사드립니다. 지난 10년 동안의 다른 놀라운 작품들과 나란히 서는 것 자체가 영광입니다. Lands Between에 대한 여러분의 열정과 헌신에 항상 감사드립니다. 투표는 1월 2일까지 진행되니 마음에 드는 작품에 투표해주세요!",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
-        "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
         "interest_score": 4.58
       }
@@ -2827,7 +2827,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.3
+        "interest_score": 11.28
       },
       {
         "game": "콜 오브 듀티",
