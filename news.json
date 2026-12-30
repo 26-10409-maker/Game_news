@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:06:51.809311+00:00",
+  "generated_at": "2026-12-30T09:17:45.748000+00:00",
   "refresh_minutes": 30,
   "language": "ko",
   "ranking_note": "실제 조회수 순위가 아니라 최신성, 업데이트·이벤트·대회 등 제목 신호를 기준으로 계산한 주목도입니다.",
@@ -18,7 +18,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
         "published": "2026-12-23T00:24:59+00:00",
         "category": "공지",
-        "interest_score": 5.44
+        "interest_score": 5.42
       },
       {
         "game": "에이펙스 레전드",
@@ -31,7 +31,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
         "published": "2026-12-17T12:56:19+00:00",
         "category": "공지",
-        "interest_score": 3.52
+        "interest_score": 3.5
       },
       {
         "game": "에이펙스 레전드",
@@ -44,7 +44,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
         "published": "2026-12-16T18:08:31+00:00",
         "category": "업데이트",
-        "interest_score": 9.25
+        "interest_score": 9.23
       },
       {
         "game": "에이펙스 레전드",
@@ -57,7 +57,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
         "published": "2026-12-16T05:50:51+00:00",
         "category": "공지",
-        "interest_score": 3.07
+        "interest_score": 3.05
       },
       {
         "game": "에이펙스 레전드",
@@ -70,7 +70,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723110",
         "published": "2026-12-16T04:42:46+00:00",
         "category": "업데이트",
-        "interest_score": 9.05
+        "interest_score": 9.03
       },
       {
         "game": "에이펙스 레전드",
@@ -83,7 +83,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
         "published": "2026-12-14T19:24:05+00:00",
         "category": "업데이트",
-        "interest_score": 8.56
+        "interest_score": 8.55
       },
       {
         "game": "에이펙스 레전드",
@@ -96,7 +96,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130380",
         "published": "2026-12-14T17:58:22+00:00",
         "category": "업데이트",
-        "interest_score": 8.54
+        "interest_score": 8.53
       },
       {
         "game": "에이펙스 레전드",
@@ -401,7 +401,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
         "published": "2026-12-16T23:09:53+00:00",
         "category": "업데이트",
-        "interest_score": 9.32
+        "interest_score": 9.3
       },
       {
         "game": "카운터 스트라이크 2",
@@ -414,7 +414,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726825",
         "published": "2026-12-16T23:09:34+00:00",
         "category": "공지",
-        "interest_score": 3.32
+        "interest_score": 3.3
       },
       {
         "game": "카운터 스트라이크 2",
@@ -598,7 +598,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
         "published": "2026-12-18T17:00:36+00:00",
         "category": "공지",
-        "interest_score": 3.93
+        "interest_score": 3.91
       },
       {
         "game": "콜 오브 듀티",
@@ -611,7 +611,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
         "published": "2026-12-17T22:43:53+00:00",
         "category": "공지",
-        "interest_score": 3.66
+        "interest_score": 3.65
       },
       {
         "game": "콜 오브 듀티",
@@ -795,7 +795,7 @@
         "url": "https://www.minecraft.net/en-us/feeds/community-content/rss",
         "published": "2026-12-21T17:00:00+00:00",
         "category": "소식",
-        "interest_score": 3.98
+        "interest_score": 3.96
       }
     ],
     "로블록스": [
@@ -929,7 +929,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137134832",
         "published": "2026-12-15T17:30:00+00:00",
         "category": "업데이트",
-        "interest_score": 8.89
+        "interest_score": 8.87
       },
       {
         "game": "테라리아",
@@ -1575,7 +1575,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
         "published": "2026-12-29T12:12:48+00:00",
         "category": "게임 소식",
-        "interest_score": 6.71
+        "interest_score": 6.69
       },
       {
         "game": "엘든 링",
@@ -1588,7 +1588,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.65
       },
       {
         "game": "엘든 링",
@@ -1601,7 +1601,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751817",
         "published": "2026-12-22T15:21:15+00:00",
         "category": "게임 소식",
-        "interest_score": 4.31
+        "interest_score": 4.29
       },
       {
         "game": "엘든 링",
@@ -1614,7 +1614,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751570",
         "published": "2026-12-22T14:22:45+00:00",
         "category": "게임 소식",
-        "interest_score": 4.29
+        "interest_score": 4.27
       },
       {
         "game": "엘든 링",
@@ -1627,7 +1627,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.21
+        "interest_score": 4.2
       },
       {
         "game": "엘든 링",
@@ -1640,7 +1640,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131190",
         "published": "2026-12-14T22:21:33+00:00",
         "category": "게임 소식",
-        "interest_score": 1.61
+        "interest_score": 1.59
       },
       {
         "game": "엘든 링",
@@ -1653,7 +1653,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137126982",
         "published": "2026-12-13T19:26:18+00:00",
         "category": "게임 소식",
-        "interest_score": 1.22
+        "interest_score": 1.2
       },
       {
         "game": "엘든 링",
@@ -1774,7 +1774,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763363",
         "published": "2026-12-25T18:00:59+00:00",
         "category": "게임 소식",
-        "interest_score": 5.39
+        "interest_score": 5.38
       },
       {
         "game": "포르자 호라이즌",
@@ -1787,7 +1787,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
         "published": "2026-12-24T15:30:38+00:00",
         "category": "이벤트",
-        "interest_score": 11.01
+        "interest_score": 10.99
       },
       {
         "game": "포르자 호라이즌",
@@ -1800,7 +1800,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748283",
         "published": "2026-12-21T16:00:18+00:00",
         "category": "게임 소식",
-        "interest_score": 3.97
+        "interest_score": 3.95
       },
       {
         "game": "포르자 호라이즌",
@@ -1813,7 +1813,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738446",
         "published": "2026-12-18T18:00:08+00:00",
         "category": "게임 소식",
-        "interest_score": 2.94
+        "interest_score": 2.93
       },
       {
         "game": "포르자 호라이즌",
@@ -1826,7 +1826,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730145",
         "published": "2026-12-17T15:30:22+00:00",
         "category": "게임 소식",
-        "interest_score": 2.56
+        "interest_score": 2.54
       },
       {
         "game": "포르자 호라이즌",
@@ -1973,7 +1973,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463775487",
         "published": "2026-12-29T17:53:25+00:00",
         "category": "게임 소식",
-        "interest_score": 6.79
+        "interest_score": 6.78
       },
       {
         "game": "발더스 게이트 3",
@@ -1986,7 +1986,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774731",
         "published": "2026-12-29T13:32:49+00:00",
         "category": "게임 소식",
-        "interest_score": 6.73
+        "interest_score": 6.71
       },
       {
         "game": "발더스 게이트 3",
@@ -1999,7 +1999,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.65
       },
       {
         "game": "발더스 게이트 3",
@@ -2012,7 +2012,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.37
+        "interest_score": 6.35
       },
       {
         "game": "발더스 게이트 3",
@@ -2025,7 +2025,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.33
+        "interest_score": 6.31
       },
       {
         "game": "발더스 게이트 3",
@@ -2038,7 +2038,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
         "published": "2026-12-22T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 4.21
+        "interest_score": 4.2
       },
       {
         "game": "발더스 게이트 3",
@@ -2051,7 +2051,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732958",
         "published": "2026-12-17T18:53:16+00:00",
         "category": "게임 소식",
-        "interest_score": 2.61
+        "interest_score": 2.59
       },
       {
         "game": "발더스 게이트 3",
@@ -2170,7 +2170,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.44
+        "interest_score": 6.43
       },
       {
         "game": "Among Us",
@@ -2721,7 +2721,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463775487",
         "published": "2026-12-29T17:53:25+00:00",
         "category": "게임 소식",
-        "interest_score": 6.79
+        "interest_score": 6.78
       },
       {
         "game": "발더스 게이트 3",
@@ -2734,7 +2734,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774731",
         "published": "2026-12-29T13:32:49+00:00",
         "category": "게임 소식",
-        "interest_score": 6.73
+        "interest_score": 6.71
       },
       {
         "game": "엘든 링",
@@ -2747,7 +2747,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463774539",
         "published": "2026-12-29T12:12:48+00:00",
         "category": "게임 소식",
-        "interest_score": 6.71
+        "interest_score": 6.69
       },
       {
         "game": "엘든 링",
@@ -2760,7 +2760,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.65
       },
       {
         "game": "발더스 게이트 3",
@@ -2773,7 +2773,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
         "published": "2026-12-29T09:00:00+00:00",
         "category": "게임 소식",
-        "interest_score": 6.66
+        "interest_score": 6.65
       },
       {
         "game": "Among Us",
@@ -2786,7 +2786,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772210",
         "published": "2026-12-28T18:00:38+00:00",
         "category": "게임 소식",
-        "interest_score": 6.44
+        "interest_score": 6.43
       },
       {
         "game": "발더스 게이트 3",
@@ -2799,7 +2799,7 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771310",
         "published": "2026-12-28T12:42:59+00:00",
         "category": "게임 소식",
-        "interest_score": 6.37
+        "interest_score": 6.35
       },
       {
         "game": "발더스 게이트 3",
@@ -2812,23 +2812,10 @@
         "url": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463770898",
         "published": "2026-12-28T09:56:32+00:00",
         "category": "게임 소식",
-        "interest_score": 6.33
+        "interest_score": 6.31
       }
     ],
     "popular": [
-      {
-        "game": "포르자 호라이즌",
-        "title": "Flex Some American Muscle this Holiday Season!",
-        "title_ko": "이번 휴가 시즌에 미국의 근육을 뽐내보세요!",
-        "summary": "Complete the holiday tour of performance luxury wagons with the 2014 Cadillac CTS-V Sport Wagon, a turbocharged vehicle with Cadillac’s unique touch for comfort. To get this beast of a ride moving Cadillac put a 6.2-liter V8 engine inside of it. We believe this decision was made in case a street race arose on your weekend dives with your family. Better believe the CTS-V Sport Wagon will perform in that situation clocking in a 0-60 mph time of about 4 seconds and can finish a quarter-mile race in about 12 seconds. Racecar-esque times around the track won’t stop the American brand from fitting this car with luxurious and comfortable leather interiors. Unlock this station wagon monster with 20 PTS on the Festival Playlist until December 31. SERIES REWARDS 80 PTS: 2022 BMW i4 160 PTS: 2018 Audi RS 4 Avant SPRING REWARDS 20 PTS: 2014 Cadillac CTS-V Sport Wagon 40 PTS: Backstage Pass Your fina",
-        "summary_ko": "편안함을 위한 Cadillac의 독특한 터치가 적용된 터보차저 차량인 2014 Cadillac CTS-V Sport Wagon으로 고성능 럭셔리 왜건의 휴가 여행을 완성하세요. 이 야수를 움직이는 캐딜락을 만들기 위해 6.2리터 V8 엔진을 내부에 장착했습니다. 우리는 가족과 함께하는 주말 다이빙에서 거리 경주가 발생할 경우를 대비해 이 결정이 내려졌다고 믿습니다. CTS-V 스포츠 왜건이 그러한 상황에서 약 4초의 0-60mph 시간을 기록하고 약 12초 만에 1/4마일 경주를 완료할 수 있다고 더 잘 믿으십시오. 트랙 주변에서 경주용 자동차와 같은 시간이 흘러도 미국 브랜드가 이 차에 고급스럽고 편안한 가죽 인테리어를 적용하는 것을 막을 수는 없습니다. 12월 31일까지 페스티벌 플레이 목록에서 20 PTS로 스테이션 왜건 몬스터를 잠금 해제하세요. 시리즈 보상 80 PTS: 2022 BMW i4 160 PTS: 2018 Audi RS 4 Avant SPRING 보상 20 PTS: 2014 Cadillac CTS-V Sport Wagon 40 PTS: 백스테이지 패스 유인",
-        "translated": true,
-        "translation_status": "ok",
-        "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759856",
-        "published": "2026-12-24T15:30:38+00:00",
-        "category": "이벤트",
-        "interest_score": 11.01
-      },
       {
         "game": "콜 오브 듀티",
         "title": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Patch Notes",
@@ -2916,6 +2903,19 @@
         "translated": true,
         "translation_status": "ok",
         "url": "https://overwatch.blizzard.com/news/24296053/director-s-take-battle-pass-revamp",
+        "published": "",
+        "category": "업데이트",
+        "interest_score": 11
+      },
+      {
+        "game": "오버워치 2",
+        "title": "Reign of Talon – Season 4: Heroes of Busan Brings Out the Best D.Mon enters the fight as the newest Tank Hero to defend Busan in a season built to bring out the Hero in each other on the battlefield!",
+        "title_ko": "Reign of Talon – 시즌 4: 부산의 영웅들이 최고의 능력을 발휘합니다. D.Mon은 전장에서 서로의 영웅을 이끌어내기 위해 만들어진 시즌에서 부산을 방어할 최신 탱크 영웅으로 전투에 참여합니다!",
+        "summary": "",
+        "summary_ko": "",
+        "translated": true,
+        "translation_status": "ok",
+        "url": "https://overwatch.blizzard.com/news/24295381/reign-of-talon-season-4-heroes-of-busan-brings-out-the-best",
         "published": "",
         "category": "업데이트",
         "interest_score": 11
